@@ -7,16 +7,16 @@
       "publishedAt": "Fri, 27 Nov 2026 01:10:02 +0000"
     },
     {
-      "code": "THANKYOU26",
-      "publishedAt": "Thu, 26 Nov 2026 12:30:01 +0000"
-    },
-    {
       "code": "GOGOWOS",
       "publishedAt": "Wed, 25 Nov 2026 06:30:01 +0000"
     },
     {
+      "code": "THANKYOU26",
+      "publishedAt": ""
+    },
+    {
       "code": "OFFICIALSTORE1124",
-      "publishedAt": "Tue, 24 Nov 2026 03:10:02 +0000"
+      "publishedAt": ""
     },
     {
       "code": "WORKERSTHANKS",
@@ -48,14 +48,6 @@
     },
     {
       "code": "WOS1025",
-      "publishedAt": ""
-    },
-    {
-      "code": "VIP1021",
-      "publishedAt": ""
-    },
-    {
-      "code": "WOS1018",
       "publishedAt": ""
     }
   ]

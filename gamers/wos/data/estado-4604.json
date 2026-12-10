@@ -2,7 +2,7 @@
  "source": "WoS Atlas",
  "sourceUrl": "https://wosatlas.com",
  "serverId": "4604",
- "fetchedAt": "2026-12-09T12:09:01.078Z",
+ "fetchedAt": "2026-12-10T03:49:35.578Z",
  "boards": {
   "alliance.rank": {
    "board": "alliance.rank",
@@ -303,7 +303,7 @@
      "subject_server_id": null
     },
     {
-     "name": "Mustafa مصطفى",
+     "name": "Mustafa م��طفى",
      "rank": 17,
      "value": 45,
      "subject_id": "207537716",
@@ -774,7 +774,7 @@
    "players": 2710,
    "alliances": 501,
    "player_power": 52060616749,
-   "refreshed_at": "2026-12-09T11:05:21.641193+00:00"
+   "refreshed_at": "2026-12-10T03:39:46.577818+00:00"
   },
   "season": null,
   "opened_at": "2026-08-04T05:57:31.797+00:00",
@@ -792,7 +792,7 @@
   "opened_at_precision": "month"
  },
  "summary": {
-  "as_of": "2026-12-09T11:05:21.641193+00:00",
+  "as_of": "2026-12-10T03:49:28.695435+00:00",
   "since": "2026-10-17",
   "series": [
    {
@@ -1104,18 +1104,18 @@
   ],
   "windows": {
    "7d": {
-    "from": "2026-12-02",
+    "from": "2026-12-03",
     "cities": {
      "now": 1510,
-     "pct": -2.96,
-     "then": 1556,
-     "delta": -46
+     "pct": -2.71,
+     "then": 1552,
+     "delta": -42
     },
     "players": {
      "now": 2710,
-     "pct": 0.59,
-     "then": 2694,
-     "delta": 16
+     "pct": 0.48,
+     "then": 2697,
+     "delta": 13
     },
     "alliances": {
      "now": 501,
@@ -1125,24 +1125,24 @@
     },
     "player_power": {
      "now": 52060616749,
-     "pct": 6.02,
-     "then": 49104458521,
-     "delta": 2956158228
+     "pct": 5.25,
+     "then": 49464908849,
+     "delta": 2595707900
     }
    },
    "30d": {
-    "from": "2026-11-09",
+    "from": "2026-11-10",
     "cities": {
      "now": 1510,
-     "pct": -16.16,
-     "then": 1801,
-     "delta": -291
+     "pct": -15.5,
+     "then": 1787,
+     "delta": -277
     },
     "players": {
      "now": 2710,
-     "pct": 3.71,
-     "then": 2613,
-     "delta": 97
+     "pct": 3.44,
+     "then": 2620,
+     "delta": 90
     },
     "alliances": {
      "now": 501,
@@ -1152,9 +1152,9 @@
     },
     "player_power": {
      "now": 52060616749,
-     "pct": 27.67,
-     "then": 40777073175,
-     "delta": 11283543574
+     "pct": 27.26,
+     "then": 40908346244,
+     "delta": 11152270505
     }
    }
   },

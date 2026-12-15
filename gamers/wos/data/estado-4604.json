@@ -2,7 +2,7 @@
  "source": "WoS Atlas",
  "sourceUrl": "https://wosatlas.com",
  "serverId": "4604",
- "fetchedAt": "2026-12-14T15:00:24.822Z",
+ "fetchedAt": "2026-12-15T14:29:57.654Z",
  "boards": {
   "alliance.rank": {
    "board": "alliance.rank",
@@ -10,7 +10,7 @@
     {
      "name": "TenToesDown",
      "rank": 1,
-     "value": 8196035129,
+     "value": 8247154855,
      "subject_id": "4604000012",
      "alliance_tag": "TTD",
      "subject_server_id": null
@@ -18,7 +18,7 @@
     {
      "name": "PHOENIX",
      "rank": 2,
-     "value": 7110672187,
+     "value": 7087737918,
      "subject_id": "4604000001",
      "alliance_tag": "PHX",
      "subject_server_id": null
@@ -26,7 +26,7 @@
     {
      "name": "ELITE",
      "rank": 3,
-     "value": 5940335457,
+     "value": 5902939371,
      "subject_id": "4604000201",
      "alliance_tag": "ELI",
      "subject_server_id": null
@@ -34,7 +34,7 @@
     {
      "name": "ThePack",
      "rank": 4,
-     "value": 4270354775,
+     "value": 4334067521,
      "subject_id": "4604000101",
      "alliance_tag": "TWP",
      "subject_server_id": null
@@ -42,7 +42,7 @@
     {
      "name": "DieKämpfer",
      "rank": 5,
-     "value": 3473242453,
+     "value": 3484127034,
      "subject_id": "4604000025",
      "alliance_tag": "DEU",
      "subject_server_id": null
@@ -50,7 +50,7 @@
     {
      "name": "Skullbocks",
      "rank": 6,
-     "value": 2752182032,
+     "value": 2765141532,
      "subject_id": "4604000429",
      "alliance_tag": "SKB",
      "subject_server_id": null
@@ -58,31 +58,31 @@
     {
      "name": "HavingFun",
      "rank": 7,
-     "value": 2188300071,
+     "value": 2187481775,
      "subject_id": "4604000092",
      "alliance_tag": "LOL",
      "subject_server_id": null
     },
     {
-     "name": "universal",
-     "rank": 8,
-     "value": 1794431661,
-     "subject_id": "4604000035",
-     "alliance_tag": "REX",
-     "subject_server_id": null
-    },
-    {
      "name": "TTDacademy",
-     "rank": 9,
-     "value": 1771605805,
+     "rank": 8,
+     "value": 1857676614,
      "subject_id": "4604000471",
      "alliance_tag": "ttd",
      "subject_server_id": null
     },
     {
+     "name": "universal",
+     "rank": 9,
+     "value": 1828643003,
+     "subject_id": "4604000035",
+     "alliance_tag": "REX",
+     "subject_server_id": null
+    },
+    {
      "name": "RESTINPEACE",
      "rank": 10,
-     "value": 1353149532,
+     "value": 1318001433,
      "subject_id": "4604000099",
      "alliance_tag": "RIP",
      "subject_server_id": null
@@ -90,7 +90,7 @@
     {
      "name": "LaLégionNoir",
      "rank": 11,
-     "value": 1273672143,
+     "value": 1281285613,
      "subject_id": "4604000299",
      "alliance_tag": "LLN",
      "subject_server_id": null
@@ -98,7 +98,7 @@
     {
      "name": "EASTWESTEQUALITY",
      "rank": 12,
-     "value": 782091817,
+     "value": 783463828,
      "subject_id": "4604000108",
      "alliance_tag": "EWE",
      "subject_server_id": null
@@ -106,7 +106,7 @@
     {
      "name": "PHOENIXACADEMY",
      "rank": 13,
-     "value": 703909396,
+     "value": 771197469,
      "subject_id": "4604000434",
      "alliance_tag": "phx",
      "subject_server_id": null
@@ -114,7 +114,7 @@
     {
      "name": "KDA",
      "rank": 14,
-     "value": 291624227,
+     "value": 293435851,
      "subject_id": "4604000105",
      "alliance_tag": "KDA",
      "subject_server_id": null
@@ -122,7 +122,7 @@
     {
      "name": "SKRAGGA",
      "rank": 15,
-     "value": 257794474,
+     "value": 259834575,
      "subject_id": "4604000595",
      "alliance_tag": "SYY",
      "subject_server_id": null
@@ -130,46 +130,46 @@
     {
      "name": "Greeneyes",
      "rank": 16,
-     "value": 254743982,
+     "value": 255486758,
      "subject_id": "4604000094",
      "alliance_tag": "RFX",
      "subject_server_id": null
     },
     {
-     "name": "FrozenFist",
+     "name": "TheGoldenGirls",
      "rank": 17,
-     "value": 234003334,
-     "subject_id": "4604000562",
-     "alliance_tag": "FzF",
-     "subject_server_id": null
-    },
-    {
-     "name": "Blackstorm",
-     "rank": 18,
-     "value": 223712544,
-     "subject_id": "4604000254",
-     "alliance_tag": "BST",
+     "value": 241971087,
+     "subject_id": "4604000134",
+     "alliance_tag": "TGG",
      "subject_server_id": null
     },
     {
      "name": "TILTteam",
-     "rank": 19,
-     "value": 178411326,
+     "rank": 18,
+     "value": 179094776,
      "subject_id": "4604000453",
      "alliance_tag": "TLT",
      "subject_server_id": null
     },
     {
-     "name": "TheGoldenGirls",
+     "name": "Frozen",
+     "rank": 19,
+     "value": 170520722,
+     "subject_id": "4604000266",
+     "alliance_tag": "xFx",
+     "subject_server_id": null
+    },
+    {
+     "name": "Jessgiz",
      "rank": 20,
-     "value": 175610637,
-     "subject_id": "4604000134",
-     "alliance_tag": "TGG",
+     "value": 168690318,
+     "subject_id": "4604000084",
+     "alliance_tag": "SEq",
      "subject_server_id": null
     }
    ],
    "server_id": "4604",
-   "observed_at": "2026-12-14T12:15:00+00:00"
+   "observed_at": "2026-12-15T11:29:26+00:00"
   },
   "furnace.rank": {
    "board": "furnace.rank",
@@ -336,7 +336,7 @@
     }
    ],
    "server_id": "4604",
-   "observed_at": "2026-12-14T12:15:08+00:00"
+   "observed_at": "2026-12-15T11:29:34+00:00"
   },
   "kill.rank": {
    "board": "kill.rank",
@@ -376,7 +376,7 @@
     {
      "name": "Alsosonny",
      "rank": 5,
-     "value": 19792605,
+     "value": 19982520,
      "subject_id": "207555417",
      "alliance_tag": "PHX",
      "subject_server_id": null
@@ -416,7 +416,7 @@
     {
      "name": "Disku",
      "rank": 10,
-     "value": 12519400,
+     "value": 12560862,
      "subject_id": "207497950",
      "alliance_tag": "DEU",
      "subject_server_id": null
@@ -462,7 +462,7 @@
      "subject_server_id": null
     },
     {
-     "name": "ｓｏｚｂｅｐᵀᵀ��",
+     "name": "ｓｏｚｂｅｐᵀᵀᴰ",
      "rank": 16,
      "value": 11147497,
      "subject_id": "207522339",
@@ -480,7 +480,7 @@
     {
      "name": "X=X_WAR_X=X",
      "rank": 18,
-     "value": 10694071,
+     "value": 10842008,
      "subject_id": "207565745",
      "alliance_tag": "PHX",
      "subject_server_id": null
@@ -503,7 +503,7 @@
     }
    ],
    "server_id": "4604",
-   "observed_at": "2026-12-14T12:15:05+00:00"
+   "observed_at": "2026-12-15T11:29:31+00:00"
   },
   "power.rank": {
    "board": "power.rank",
@@ -511,7 +511,7 @@
     {
      "name": "Domeus",
      "rank": 1,
-     "value": 248655413,
+     "value": 249247871,
      "subject_id": "207548888",
      "alliance_tag": "TTD",
      "subject_server_id": null
@@ -519,7 +519,7 @@
     {
      "name": "Aurelius",
      "rank": 2,
-     "value": 246282011,
+     "value": 247248700,
      "subject_id": "207517591",
      "alliance_tag": "PHX",
      "subject_server_id": null
@@ -527,7 +527,7 @@
     {
      "name": "Jay J",
      "rank": 3,
-     "value": 239898539,
+     "value": 240595256,
      "subject_id": "207501122",
      "alliance_tag": "ELI",
      "subject_server_id": null
@@ -535,7 +535,7 @@
     {
      "name": "guill4ume",
      "rank": 4,
-     "value": 219884451,
+     "value": 220619876,
      "subject_id": "207535359",
      "alliance_tag": "TTD",
      "subject_server_id": null
@@ -543,7 +543,7 @@
     {
      "name": "Paul Atreidès",
      "rank": 5,
-     "value": 195837779,
+     "value": 196347860,
      "subject_id": "207498255",
      "alliance_tag": "TTD",
      "subject_server_id": null
@@ -551,7 +551,7 @@
     {
      "name": "Alsosonny",
      "rank": 6,
-     "value": 183676376,
+     "value": 184675224,
      "subject_id": "207555417",
      "alliance_tag": "PHX",
      "subject_server_id": null
@@ -559,7 +559,7 @@
     {
      "name": "Mysia",
      "rank": 7,
-     "value": 175926935,
+     "value": 176595328,
      "subject_id": "207560188",
      "alliance_tag": "PHX",
      "subject_server_id": null
@@ -575,7 +575,7 @@
     {
      "name": "RAMM",
      "rank": 9,
-     "value": 148032409,
+     "value": 149209822,
      "subject_id": "207563763",
      "alliance_tag": "TTD",
      "subject_server_id": null
@@ -583,7 +583,7 @@
     {
      "name": "qIIdmI",
      "rank": 10,
-     "value": 141731181,
+     "value": 142277853,
      "subject_id": "207519079",
      "alliance_tag": "ELI",
      "subject_server_id": null
@@ -591,7 +591,7 @@
     {
      "name": "Wardog",
      "rank": 11,
-     "value": 139038187,
+     "value": 139283106,
      "subject_id": "207543360",
      "alliance_tag": "ELI",
      "subject_server_id": null
@@ -599,7 +599,7 @@
     {
      "name": "TradeMark",
      "rank": 12,
-     "value": 138958437,
+     "value": 139160395,
      "subject_id": "207565364",
      "alliance_tag": "TTD",
      "subject_server_id": null
@@ -615,7 +615,7 @@
     {
      "name": "Mustafa مصطفى",
      "rank": 14,
-     "value": 135322569,
+     "value": 135881081,
      "subject_id": "207537716",
      "alliance_tag": "TTD",
      "subject_server_id": null
@@ -623,7 +623,7 @@
     {
      "name": "Sinister",
      "rank": 15,
-     "value": 131892895,
+     "value": 132089885,
      "subject_id": "207607523",
      "alliance_tag": "TWP",
      "subject_server_id": null
@@ -631,7 +631,7 @@
     {
      "name": "Randy",
      "rank": 16,
-     "value": 131542789,
+     "value": 131562039,
      "subject_id": "207573265",
      "alliance_tag": "TTD",
      "subject_server_id": null
@@ -639,7 +639,7 @@
     {
      "name": "Gusu",
      "rank": 17,
-     "value": 124792646,
+     "value": 125415722,
      "subject_id": "207517816",
      "alliance_tag": "TTD",
      "subject_server_id": null
@@ -647,7 +647,7 @@
     {
      "name": "aNdRo",
      "rank": 18,
-     "value": 123307974,
+     "value": 124112084,
      "subject_id": "207544613",
      "alliance_tag": "PHX",
      "subject_server_id": null
@@ -655,7 +655,7 @@
     {
      "name": "KOR_Woogi",
      "rank": 19,
-     "value": 123204397,
+     "value": 123387548,
      "subject_id": "207604386",
      "alliance_tag": "ELI",
      "subject_server_id": null
@@ -663,14 +663,14 @@
     {
      "name": "ak47ak",
      "rank": 20,
-     "value": 118354788,
+     "value": 118953679,
      "subject_id": "207614226",
      "alliance_tag": "PHX",
      "subject_server_id": null
     }
    ],
    "server_id": "4604",
-   "observed_at": "2026-12-14T12:15:03+00:00"
+   "observed_at": "2026-12-15T11:29:28+00:00"
   }
  },
  "meta": {
@@ -708,7 +708,7 @@
     "subject_kind": "player"
    }
   ],
-  "server_count": 4143
+  "server_count": 4145
  },
  "server": {
   "kind": "normal",
@@ -721,61 +721,52 @@
     "since": "2026-12-06T05:42:04.41+00:00",
     "until": null,
     "alliance_id": null,
-    "last_seen_at": "2026-12-14T06:40:47.759+00:00"
+    "last_seen_at": "2026-12-15T06:40:00.018+00:00"
    },
    {
-    "uid": "207604161",
+    "uid": "207498116",
     "role": "official",
     "slot": "2",
-    "since": "2026-12-14T06:40:47.759+00:00",
+    "since": "2026-12-15T06:40:00.018+00:00",
     "until": null,
     "alliance_id": null,
-    "last_seen_at": "2026-12-14T06:40:47.759+00:00"
+    "last_seen_at": "2026-12-15T06:40:00.018+00:00"
    },
    {
-    "uid": "207611376",
+    "uid": "207575752",
     "role": "official",
     "slot": "3",
-    "since": "2026-12-13T06:26:55.746+00:00",
+    "since": "2026-12-15T06:40:00.018+00:00",
     "until": null,
     "alliance_id": null,
-    "last_seen_at": "2026-12-14T06:40:47.759+00:00"
+    "last_seen_at": "2026-12-15T06:40:00.018+00:00"
    },
    {
-    "uid": "207499983",
-    "role": "official",
-    "slot": "4",
-    "since": "2026-12-14T06:40:47.759+00:00",
-    "until": null,
-    "alliance_id": null,
-    "last_seen_at": "2026-12-14T06:40:47.759+00:00"
-   },
-   {
-    "uid": "207565364",
+    "uid": "207599071",
     "role": "official",
     "slot": "5",
-    "since": "2026-12-14T06:40:47.759+00:00",
+    "since": "2026-12-15T06:40:00.018+00:00",
     "until": null,
     "alliance_id": null,
-    "last_seen_at": "2026-12-14T06:40:47.759+00:00"
+    "last_seen_at": "2026-12-15T06:40:00.018+00:00"
    },
    {
-    "uid": "207553579",
+    "uid": "207504827",
     "role": "official",
     "slot": "6",
-    "since": "2026-12-14T06:40:47.759+00:00",
+    "since": "2026-12-15T06:40:00.018+00:00",
     "until": null,
     "alliance_id": null,
-    "last_seen_at": "2026-12-14T06:40:47.759+00:00"
+    "last_seen_at": "2026-12-15T06:40:00.018+00:00"
    },
    {
-    "uid": "213604769",
+    "uid": "207577619",
     "role": "official",
     "slot": "7",
-    "since": "2026-12-14T06:40:47.759+00:00",
+    "since": "2026-12-15T06:40:00.018+00:00",
     "until": null,
     "alliance_id": null,
-    "last_seen_at": "2026-12-14T06:40:47.759+00:00"
+    "last_seen_at": "2026-12-15T06:40:00.018+00:00"
    }
   ],
   "groups": [
@@ -784,15 +775,15 @@
     "since": "2026-12-06T05:42:04.41+00:00",
     "until": null,
     "group_id": "svs-4604-4605",
-    "last_seen_at": "2026-12-14T06:40:47.759+00:00"
+    "last_seen_at": "2026-12-15T06:40:00.018+00:00"
    }
   ],
   "rollup": {
-   "cities": 1483,
+   "cities": 1488,
    "players": 2720,
-   "alliances": 501,
-   "player_power": 53709938423,
-   "refreshed_at": "2026-12-14T13:20:50.887973+00:00"
+   "alliances": 500,
+   "player_power": 53776500457,
+   "refreshed_at": "2026-12-15T12:27:46.183746+00:00"
   },
   "season": null,
   "opened_at": "2026-08-04T05:57:31.797+00:00",
@@ -804,13 +795,13 @@
    "season_ends_at": null,
    "season_started_at": null
   },
-  "last_seen_at": "2026-12-14T06:40:47.759+00:00",
+  "last_seen_at": "2026-12-15T06:40:00.018+00:00",
   "first_seen_at": "2026-08-27T22:03:30.207+00:00",
   "generation_ceiling": 3,
   "opened_at_precision": "month"
  },
  "summary": {
-  "as_of": "2026-12-14T13:20:50.887973+00:00",
+  "as_of": "2026-12-15T12:27:46.183746+00:00",
   "since": "2026-10-17",
   "series": [
    {
@@ -1148,61 +1139,67 @@
     "players": 2720,
     "alliances": 501,
     "player_power": 53709938423
+   },
+   {
+    "day": "2026-12-15",
+    "players": 2720,
+    "alliances": 500,
+    "player_power": 53776500457
    }
   ],
   "windows": {
    "7d": {
-    "from": "2026-12-07",
+    "from": "2026-12-08",
     "cities": {
-     "now": 1483,
-     "pct": -2.31,
-     "then": 1518,
-     "delta": -35
+     "now": 1488,
+     "pct": -1.59,
+     "then": 1512,
+     "delta": -24
     },
     "players": {
      "now": 2720,
-     "pct": 0.52,
-     "then": 2706,
-     "delta": 14
+     "pct": 0.37,
+     "then": 2710,
+     "delta": 10
     },
     "alliances": {
-     "now": 501,
-     "pct": 0.2,
-     "then": 500,
-     "delta": 1
+     "now": 500,
+     "pct": -0.2,
+     "then": 501,
+     "delta": -1
     },
     "player_power": {
-     "now": 53709938423,
-     "pct": 4.33,
-     "then": 51480199899,
-     "delta": 2229738524
+     "now": 53776500457,
+     "pct": 4.25,
+     "then": 51583874573,
+     "delta": 2192625884
     }
    },
    "30d": {
-    "from": "2026-11-14",
+    "from": "2026-11-15",
     "cities": {
-     "now": 1483,
-     "pct": -14.48,
-     "then": 1734,
-     "delta": -251
+     "now": 1488,
+     "pct": -13.44,
+     "then": 1719,
+     "delta": -231
     },
     "players": {
      "now": 2720,
-     "pct": 3.03,
-     "then": 2640,
-     "delta": 80
+     "pct": 2.87,
+     "then": 2644,
+     "delta": 76
     },
     "alliances": {
-     "now": 501,
-     "pct": 0.2,
+     "now": 500,
+     "pct": 0,
      "then": 500,
-     "delta": 1
+     "delta": 0
     },
     "player_power": {
-     "now": 53709938423,
-     "pct": 26.83,
-     "then": 42347245372,
-     "delta": 11362693051
+     "now": 53776500457,
+     "pct": 25.59,
+     "then": 42819296915,
+     "delta": 10957203542
     }
    }
   },
@@ -1212,181 +1209,181 @@
     "tag": "TTD",
     "name": "TenToesDown",
     "rank": 1,
-    "power": 8196035129,
+    "power": 8247154855,
     "rank_7d": 1,
     "alliance_id": "4604000012",
-    "power_delta_7d": 688898887
+    "power_delta_7d": 677543425
    },
    {
     "tag": "PHX",
     "name": "PHOENIX",
     "rank": 2,
-    "power": 7110672187,
+    "power": 7087737918,
     "rank_7d": 2,
     "alliance_id": "4604000001",
-    "power_delta_7d": 459996066
+    "power_delta_7d": 348135875
    },
    {
     "tag": "ELI",
     "name": "ELITE",
     "rank": 3,
-    "power": 5940335457,
+    "power": 5902939371,
     "rank_7d": 3,
     "alliance_id": "4604000201",
-    "power_delta_7d": 221069085
+    "power_delta_7d": 81769312
    },
    {
     "tag": "TWP",
     "name": "ThePack",
     "rank": 4,
-    "power": 4270358675,
+    "power": 4334067521,
     "rank_7d": 4,
     "alliance_id": "4604000101",
-    "power_delta_7d": 285793563
+    "power_delta_7d": 248463384
    },
    {
     "tag": "DEU",
     "name": "DieKämpfer",
     "rank": 5,
-    "power": 3473242453,
+    "power": 3484151034,
     "rank_7d": 5,
     "alliance_id": "4604000025",
-    "power_delta_7d": 236795782
+    "power_delta_7d": 285799861
    },
    {
     "tag": "SKB",
     "name": "Skullbocks",
     "rank": 6,
-    "power": 2752182032,
+    "power": 2765141532,
     "rank_7d": 6,
     "alliance_id": "4604000429",
-    "power_delta_7d": -31977
+    "power_delta_7d": 47186358
    },
    {
     "tag": "LOL",
     "name": "HavingFun",
     "rank": 7,
-    "power": 2188300071,
+    "power": 2187481775,
     "rank_7d": 7,
     "alliance_id": "4604000092",
-    "power_delta_7d": 159956395
-   },
-   {
-    "tag": "REX",
-    "name": "universal",
-    "rank": 8,
-    "power": 1794431661,
-    "rank_7d": 8,
-    "alliance_id": "4604000035",
-    "power_delta_7d": 20407668
+    "power_delta_7d": 145253418
    },
    {
     "tag": "ttd",
     "name": "TTDacademy",
-    "rank": 9,
-    "power": 1771605805,
+    "rank": 8,
+    "power": 1857676614,
     "rank_7d": 9,
     "alliance_id": "4604000471",
-    "power_delta_7d": 108895121
+    "power_delta_7d": 178859812
+   },
+   {
+    "tag": "REX",
+    "name": "universal",
+    "rank": 9,
+    "power": 1828643003,
+    "rank_7d": 8,
+    "alliance_id": "4604000035",
+    "power_delta_7d": 44589613
    },
    {
     "tag": "RIP",
     "name": "RESTINPEACE",
     "rank": 10,
-    "power": 1353149532,
+    "power": 1318001433,
     "rank_7d": 10,
     "alliance_id": "4604000099",
-    "power_delta_7d": -167573111
+    "power_delta_7d": -265270964
    },
    {
     "tag": "LLN",
     "name": "LaLégionNoir",
     "rank": 11,
-    "power": 1273672143,
+    "power": 1281285613,
     "rank_7d": 11,
     "alliance_id": "4604000299",
-    "power_delta_7d": 88705808
+    "power_delta_7d": 63828829
    },
    {
     "tag": "EWE",
     "name": "EASTWESTEQUALITY",
     "rank": 12,
-    "power": 782091817,
+    "power": 783463828,
     "rank_7d": 12,
     "alliance_id": "4604000108",
-    "power_delta_7d": 16914409
+    "power_delta_7d": 18009645
    },
    {
     "tag": "phx",
     "name": "PHOENIXACADEMY",
     "rank": 13,
-    "power": 703909396,
+    "power": 771197469,
     "rank_7d": 13,
     "alliance_id": "4604000434",
-    "power_delta_7d": 118367860
+    "power_delta_7d": 166152762
    },
    {
     "tag": "KDA",
     "name": "KDA",
     "rank": 14,
-    "power": 291624227,
+    "power": 293435851,
     "rank_7d": 15,
     "alliance_id": "4604000105",
-    "power_delta_7d": 1616712
+    "power_delta_7d": 2105785
    },
    {
     "tag": "SYY",
     "name": "SKRAGGA",
     "rank": 15,
-    "power": 257794474,
+    "power": 259834575,
     "rank_7d": 16,
     "alliance_id": "4604000595",
-    "power_delta_7d": 10331011
+    "power_delta_7d": 9254352
    },
    {
     "tag": "RFX",
     "name": "Greeneyes",
     "rank": 16,
-    "power": 254743982,
+    "power": 255486758,
     "rank_7d": 17,
     "alliance_id": "4604000094",
-    "power_delta_7d": 6261593
-   },
-   {
-    "tag": "FzF",
-    "name": "FrozenFist",
-    "rank": 17,
-    "power": 234003334,
-    "rank_7d": 14,
-    "alliance_id": "4604000562",
-    "power_delta_7d": -92528671
-   },
-   {
-    "tag": "BST",
-    "name": "Blackstorm",
-    "rank": 18,
-    "power": 223712544,
-    "rank_7d": 18,
-    "alliance_id": "4604000254",
-    "power_delta_7d": -155672
-   },
-   {
-    "tag": "TLT",
-    "name": "TILTteam",
-    "rank": 19,
-    "power": 178411326,
-    "rank_7d": 20,
-    "alliance_id": "4604000453",
-    "power_delta_7d": 8204491
+    "power_delta_7d": 6342563
    },
    {
     "tag": "TGG",
     "name": "TheGoldenGirls",
-    "rank": 20,
-    "power": 175610637,
+    "rank": 17,
+    "power": 241971087,
     "rank_7d": 19,
     "alliance_id": "4604000134",
-    "power_delta_7d": 1624145
+    "power_delta_7d": 67823683
+   },
+   {
+    "tag": "FzF",
+    "name": "FrozenFist",
+    "rank": null,
+    "power": 234003334,
+    "rank_7d": 14,
+    "alliance_id": "4604000562",
+    "power_delta_7d": -93939766
+   },
+   {
+    "tag": "TLT",
+    "name": "TILTteam",
+    "rank": 18,
+    "power": 179094776,
+    "rank_7d": 20,
+    "alliance_id": "4604000453",
+    "power_delta_7d": 8083154
+   },
+   {
+    "tag": "xFx",
+    "name": "Frozen",
+    "rank": 19,
+    "power": 170520722,
+    "rank_7d": 30,
+    "alliance_id": "4604000266",
+    "power_delta_7d": 81613125
    }
   ]
  },
@@ -1395,194 +1392,206 @@
    {
     "tag": "TTD",
     "name": "TenToesDown",
-    "power": 8196035129,
+    "power": 8247154855,
     "member_count": 100,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "RY4N",
     "join_min_power": 60000000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "PHX",
     "name": "PHOENIX",
-    "power": 7110672187,
-    "member_count": 99,
+    "power": 7087737918,
+    "member_count": 98,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "Alsosonny",
     "join_min_power": 20000000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "ELI",
     "name": "ELITE",
-    "power": 5940335457,
-    "member_count": 94,
+    "power": 5902939371,
+    "member_count": 93,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "qIIdmI",
     "join_min_power": 25000000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "TWP",
     "name": "ThePack",
-    "power": 4270358675,
-    "member_count": 95,
+    "power": 4334067521,
+    "member_count": 96,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "MarcoPolo FGO",
     "join_min_power": 20000000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "DEU",
     "name": "DieKämpfer",
-    "power": 3473242453,
+    "power": 3484151034,
     "member_count": 99,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "Melicious",
     "join_min_power": 350000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "SKB",
     "name": "Skullbocks",
-    "power": 2752182032,
+    "power": 2765141532,
     "member_count": 84,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "Skybullks",
     "join_min_power": 50000000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "LOL",
     "name": "HavingFun",
-    "power": 2188300071,
-    "member_count": 100,
+    "power": 2187481775,
+    "member_count": 96,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "Uncool Princess",
     "join_min_power": 5000000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
-   },
-   {
-    "tag": "REX",
-    "name": "universal",
-    "power": 1794431661,
-    "member_count": 51,
-    "max_members": 100,
-    "alliance_level": 11,
-    "leader_name": "FdLmnsr",
-    "join_min_power": 1,
-    "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "ttd",
     "name": "TTDacademy",
-    "power": 1771605805,
-    "member_count": 80,
+    "power": 1857676614,
+    "member_count": 84,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "Lil MissTortoise",
     "join_min_power": 250000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
+   },
+   {
+    "tag": "REX",
+    "name": "universal",
+    "power": 1828643003,
+    "member_count": 52,
+    "max_members": 100,
+    "alliance_level": 11,
+    "leader_name": "FdLmnsr",
+    "join_min_power": 1,
+    "home_server_id": "4604",
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "RIP",
     "name": "RESTINPEACE",
-    "power": 1353149532,
-    "member_count": 41,
+    "power": 1318001433,
+    "member_count": 40,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "Yenna1",
     "join_min_power": 15000000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "LLN",
     "name": "LaLégionNoir",
-    "power": 1273672143,
+    "power": 1281285613,
     "member_count": 86,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "MarioCX",
     "join_min_power": 500000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "EWE",
     "name": "EASTWESTEQUALITY",
-    "power": 782091817,
+    "power": 783463828,
     "member_count": 42,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "Robertos Sanchos",
     "join_min_power": 5000000,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "phx",
     "name": "PHOENIXACADEMY",
-    "power": 703909396,
-    "member_count": 45,
+    "power": 771197469,
+    "member_count": 47,
     "max_members": 100,
     "alliance_level": 11,
     "leader_name": "Marcus",
     "join_min_power": null,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "KDA",
     "name": "KDA",
-    "power": 291624227,
+    "power": 293435851,
     "member_count": 45,
     "max_members": 80,
     "alliance_level": 8,
     "leader_name": "Mike lang",
     "join_min_power": null,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "SYY",
     "name": "SKRAGGA",
-    "power": 257794474,
+    "power": 259834575,
     "member_count": 64,
     "max_members": 64,
     "alliance_level": 7,
     "leader_name": "CpT_n3m0",
     "join_min_power": null,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "RFX",
     "name": "Greeneyes",
-    "power": 254743982,
+    "power": 255486758,
     "member_count": 17,
     "max_members": 96,
     "alliance_level": 11,
     "leader_name": "Juju722312marc",
     "join_min_power": 0,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
+   },
+   {
+    "tag": "TGG",
+    "name": "TheGoldenGirls",
+    "power": 241971087,
+    "member_count": 14,
+    "max_members": 92,
+    "alliance_level": 11,
+    "leader_name": "또롱이",
+    "join_min_power": 40000,
+    "home_server_id": "4604",
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
     "tag": "FzF",
@@ -1597,40 +1606,28 @@
     "last_seen_at": "2026-12-14T06:40:47.759+00:00"
    },
    {
-    "tag": "BST",
-    "name": "Blackstorm",
-    "power": 223712544,
-    "member_count": 25,
-    "max_members": 84,
-    "alliance_level": 9,
-    "leader_name": "iProMaX",
-    "join_min_power": 1000000,
-    "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
-   },
-   {
     "tag": "TLT",
     "name": "TILTteam",
-    "power": 178411326,
+    "power": 179094776,
     "member_count": 22,
     "max_members": 56,
     "alliance_level": 6,
     "leader_name": "DoNaT1k",
     "join_min_power": null,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    },
    {
-    "tag": "TGG",
-    "name": "TheGoldenGirls",
-    "power": 175610637,
-    "member_count": 13,
-    "max_members": 92,
-    "alliance_level": 11,
-    "leader_name": "또롱이",
-    "join_min_power": 40000,
+    "tag": "xFx",
+    "name": "Frozen",
+    "power": 170520722,
+    "member_count": 56,
+    "max_members": 56,
+    "alliance_level": 4,
+    "leader_name": "king121",
+    "join_min_power": null,
     "home_server_id": "4604",
-    "last_seen_at": "2026-12-14T12:15:12.496+00:00"
+    "last_seen_at": "2026-12-15T11:29:38.603+00:00"
    }
   ]
  }

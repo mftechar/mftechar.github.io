@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Seguridad informática: 12 medidas que sí protegen a tu negocio | MF Tech AR</title>
+<meta name="description" content="Guía práctica de seguridad informática para pymes: inventario, actualizaciones, contraseñas, doble factor, phishing, red, backups y plan de incidentes. Sin jerga y con pasos concretos." />
+<meta name="author" content="Martín Flores — MF Tech AR" />
+<meta name="theme-color" content="#0b2437" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="MF Tech AR" />
+<meta property="og:title" content="Seguridad informática: 12 medidas que sí protegen a tu negocio | MF Tech AR" />
+<meta property="og:description" content="Las 12 medidas de seguridad informática que realmente reducen el riesgo en una pyme." />
+<meta property="og:url" content="https://www.mftechar.com/blog/seguridad-informatica-guia-practica.html" />
+<meta property="og:image" content="https://www.mftechar.com/assets/og-image.jpg" />
+<meta property="article:published_time" content="2026-12-17" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://www.mftechar.com/assets/og-image.jpg" />
+<link rel="canonical" href="https://www.mftechar.com/blog/seguridad-informatica-guia-practica.html" />
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="../assets/style.css" />
+<link rel="stylesheet" href="../assets/blog.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Seguridad informática: 12 medidas que sí protegen a tu negocio",
+      "description": "Guía práctica de seguridad informática para pymes: inventario, actualizaciones, contraseñas, doble factor, phishing, red, backups y plan de incidentes. Sin jerga y con pasos concretos.",
+      "image": "https://www.mftechar.com/assets/og-image.jpg",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Person",
+        "name": "Martín Flores"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MF Tech AR",
+        "url": "https://www.mftechar.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mftechar.com/assets/logo.svg"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.mftechar.com/blog/seguridad-informatica-guia-practica.html"
+      },
+      "articleSection": "Seguridad",
+      "keywords": "seguridad informatica, ciberseguridad pymes, phishing, doble factor, backups, ransomware, proteccion de datos",
+      "inLanguage": "es-AR"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Necesito un seguro de ciberseguridad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No es lo primero. Primero hacé identidades, actualizaciones y backups. El seguro cubre parte del daño, pero no evita el incidente ni recupera la información por vos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El antivirus alcanza?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ayuda, pero no alcanza solo. La mayoría de los ingresos vienen de credenciales comprometidas o enlaces maliciosos, así que el doble factor y la revisión del correo pesan más."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta empezar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un gestor de contraseñas y una app de autenticación pueden ser gratis. El gasto principal suele ser el tiempo de configuración y, si hace falta, una llave física de seguridad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hago si ya fui víctima de un phishing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cambiá la contraseña desde otro equipo, revocá las sesiones activas, activá el doble factor y revisá los movimientos. Si ingresaron a tu correo, revisá también las reglas de reenvío automático."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Debo guardar las contraseñas en el navegador?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es aceptable si el perfil del navegador está protegido con contraseña del sistema. Un gestor dedicado da más control y permite compartir credenciales sin mostrarlas."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.mftechar.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guías",
+          "item": "https://www.mftechar.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Seguridad informática",
+          "item": "https://www.mftechar.com/blog/seguridad-informatica-guia-practica.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="MF Tech AR — inicio">
+      <img src="../assets/logo.svg" alt="" width="42" height="42" class="brand-logo" />
+      <span class="brand-text">MF Tech <b>AR</b></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="Navegación principal">
+      <a href="../index.html#servicios">Servicios</a>
+      <a href="../index.html#herramientas">Herramientas</a>
+      <a href="index.html">Guías</a>
+      <a href="../index.html#resenas">Reseñas</a>
+      <a href="../index.html#contacto">Contacto</a>
+      <a class="btn btn-small" href="https://wa.me/5492325406322?text=Hola%20Mart%C3%ADn!%20Le%C3%AD%20la%20gu%C3%ADa%20de%20la%20web%20y%20quisiera%20consultarte%20por..." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="reading-progress"><i></i></div>
+
+<div class="container article-wrap">
+  <nav class="breadcrumb" aria-label="Ruta de navegación">
+    <a href="../index.html">Inicio</a><span class="sep">/</span><a href="index.html">Guías</a><span class="sep">/</span><span>Seguridad</span>
+  </nav>
+
+  <header class="article-hero">
+    <span class="cat-chip">Seguridad</span>
+    <h1>Seguridad informática: 12 medidas que sí protegen a tu negocio</h1>
+    <p class="lead">No hace falta comprar un sistema carísimo: hace falta hacer bien lo básico. Esta guía ordena las 12 medidas que más bajan el riesgo en una pyme argentina, con pasos que podés aplicar esta semana.</p>
+    <div class="article-meta">
+      <span>17 de diciembre de 2026</span>
+      <span class="sep">·</span>
+      <span>9 min de lectura</span>
+      <span class="sep">·</span>
+      <span>Martín Flores</span>
+    </div>
+  </header>
+
+  <div class="article-layout">
+    <aside class="article-side">
+      <nav class="toc" aria-label="Índice del artículo">
+        <b>En esta guía</b>
+        <ol>
+          <li><a href="#sec-1">Por qué las pymes son el blanco fácil</a></li>
+          <li><a href="#sec-2">Paso 1: inventario y actualizaciones</a></li>
+          <li><a href="#sec-3">Paso 2: identidades y doble factor</a></li>
+          <li><a href="#sec-4">Paso 3: correo y phishing</a></li>
+          <li><a href="#sec-5">Paso 4: red y WiFi</a></li>
+          <li><a href="#sec-6">Paso 5: backups que se pueden restaurar</a></li>
+          <li><a href="#sec-7">Paso 6: equipos y cifrado</a></li>
+          <li><a href="#sec-8">Paso 7: plan de incidente en 5 pasos</a></li>
+          <li><a href="#sec-9">Checklist de 30 días</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+        </ol>
+      </nav>
+      <div class="side-cta">
+        <b>¿Lo resolvemos por vos?</b>
+        <p>Diagnóstico y presupuesto claro, sin compromiso. A distancia o en el lugar.</p>
+        <a class="btn btn-primary" href="https://wa.me/5492325406322?text=Hola%20Mart%C3%ADn!%20Le%C3%AD%20la%20gu%C3%ADa%20de%20la%20web%20y%20quisiera%20consultarte%20por..." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </aside>
+
+    <div>
+      <article class="article-body">
+
+<h2 id="sec-1">Por qué las pymes son el blanco fácil</h2>
+<p>El ataque más común no es un hacker genial rompiendo un firewall: es un correo con un link, una contraseña reutilizada o un sistema sin actualizar. Los negocios chicos son atractivos porque suelen tener menos controles y porque <b>un solo incidente puede detener la facturación</b>.</p>
+<p>Pensá la seguridad como tres cosas: <b>confidencialidad</b> (que no se filtren datos), <b>integridad</b> (que nadie cambie información sin permiso) e <b>disponibilidad</b> (que puedas seguir trabajando). Toda medida debe proteger al menos una de las tres.</p>
+<div class="callout"><b>La regla del 80/20</b><p>Con identidades bien protegidas, actualizaciones al día y backups probados, cubrís la mayor parte del riesgo real. Lo demás es refinamiento.</p></div>
+
+<h2 id="sec-2">Paso 1: inventario y actualizaciones</h2>
+<p>No podés proteger lo que no sabés que existe. Hacé una lista simple en una planilla:</p>
+<ul>
+  <li>Computadoras, notebooks, celulares y tablets (con sistema y versión).</li>
+  <li>Router, access points, cámaras, grabadores, impresoras y NAS.</li>
+  <li>Cuentas con acceso a datos sensibles: correo, ERP, banca, WhatsApp Business.</li>
+</ul>
+<p>Después, activá <b>actualizaciones automáticas</b> en sistemas operativos, navegadores, antivirus y firmware del router. Un router con cinco años sin actualizar es una puerta abierta, aunque las PCs estén impecables.</p>
+<p>Revisá la lista una vez por mes. Lo que ya no se usa, se apaga o se retira de la red.</p>
+
+<h2 id="sec-3">Paso 2: identidades y doble factor</h2>
+<p>La contraseña es la llave de todo. Tres reglas simples:</p>
+<ol>
+  <li><b>Una contraseña distinta por servicio.</b> Usá un gestor (Bitwarden, 1Password o el administrador incorporado de tu navegador).</li>
+  <li><b>Doble factor (2FA) en todo lo importante.</b> Mejor una app de autenticación o una llave física (FIDO2/YubiKey) que SMS.</li>
+  <li><b>Cero cuentas compartidas.</b> Cada persona con su usuario; si alguien se va, se desactiva ese usuario, no se cambia una contraseña entre todos.</li>
+</ol>
+<p>Empezá por el correo principal y la banca: si esos caen, el resto cae con ellos. Revisá también las cuentas que ya no usás y borrá las que no necesitás.</p>
+
+<h2 id="sec-4">Paso 3: correo y phishing</h2>
+<p>El engaño más frecuente es un correo que parece del banco, del proveedor o de tu propio jefe. Antes de hacer clic:</p>
+<ul>
+  <li>Leé la <b>dirección real</b> del remitente, no solo el nombre mostrado.</li>
+  <li>Pasá el mouse sobre el link: si el texto dice "banco.com" y el destino es otro dominio, es falso.</li>
+  <li>Desconfiá del <b>apuro</b>: "transferí ya", "tu cuenta se cierra hoy", "pagá esta factura urgente".</li>
+  <li>Ante la duda, <b>confirmá por otro canal</b>: llamada al número conocido, nunca al que viene en el correo.</li>
+</ol>
+<p>Configurá SPF, DKIM y DMARC en tu dominio: así reducís que otros se hagan pasar por tu empresa. Y activá el filtro de spam del proveedor de correo.</p>
+
+<h2 id="sec-5">Paso 4: red y WiFi</h2>
+<ul>
+  <li>Cambiá el usuario y la contraseña por defecto del router apenas lo instalás.</li>
+  <li>Usá <b>WPA2/WPA3</b> y una clave larga. Nada de WEP ni de la clave que viene en la etiqueta.</li>
+  <li>Creá una <b>red de invitados</b> separada para clientes y dispositivos personales.</li>
+  <li>Desactivá WPS y UPnP si no los usás.</li>
+  <li>Si tenés cámaras o grabadores, ponelos en su propia red o VLAN, sin acceso a Internet salvo que sea necesario.</li>
+</ul>
+<p>Para revisar qué dispositivos hay en tu red, una app como Fing sirve: si aparece algo que no reconocés, investigá antes de descartarlo.</p>
+
+<h2 id="sec-6">Paso 5: backups que se pueden restaurar</h2>
+<p>Un backup que nunca se probó no es un backup. Aplicá la regla <b>3-2-1</b>:</p>
+<ul>
+  <li><b>3 copias</b> de los datos importantes.</li>
+  <li><b>2 soportes distintos</b> (por ejemplo disco local + nube).</li>
+  <li><b>1 copia fuera del lugar</b> (nube o disco guardado en otra sede).</li>
+</ul>
+<p>La clave contra el ransomware es que una copia esté <b>desconectada o protegida con otra cuenta</b>. Si el virus cifra todo y también llega a la copia en la nube, no sirvió de nada.</p>
+<div class="callout"><b>Probá la restauración</b><p>Una vez por mes, restaurá un archivo cualquiera desde la copia. Es el único modo de saber que funciona antes de que lo necesites de verdad.</p></div>
+
+<h2 id="sec-7">Paso 6: equipos y cifrado</h2>
+<p>Activá el cifrado de disco en notebooks (<b>BitLocker</b> en Windows, <b>FileVault</b> en macOS). Si te roban el equipo, los datos quedan inaccesibles.</p>
+<ul>
+  <li>Bloqueo de pantalla automático a los 5 minutos y con contraseña al volver.</li>
+  <li>Antivirus o protección integrada activa y actualizada.</li>
+  <li>No instalar programas de sitios dudosos; los "cracks" son la vía clásica de entrada.</li>
+  <li>Celulares con actualizaciones al día y bloqueo por PIN, no solo patrón.</li>
+</ul>
+
+<h2 id="sec-8">Paso 7: plan de incidente en 5 pasos</h2>
+<p>Si algo pasó, la reacción ordenada importa más que la perfección:</p>
+<ol>
+  <li><b>Aislar:</b> desconectar el equipo afectado de la red (WiFi/cable), sin apagarlo si es posible, para conservar evidencia.</li>
+  <li><b>Documentar:</b> fecha, hora, pantallas, correos y qué hiciste. Fotos con el celular.</li>
+  <li><b>Cambiar credenciales</b> desde otro equipo limpio: correo, banca y accesos críticos.</li>
+  <li><b>Restaurar</b> desde una copia limpia y verificada antes de reconectar.</li>
+  <li><b>Pedir ayuda profesional</b> si hay datos sensibles o el incidente es grande. Y revisar qué falló para que no se repita.</li>
+</ol>
+<div class="callout"><b>Importante</b><p>Si hay datos de clientes, consultá con un abogado o con el especialista en protección de datos. En Argentina rige la Ley de Protección de Datos Personales.</p></div>
+
+<h2 id="sec-9">Checklist de 30 días</h2>
+<ul>
+  <li>Semana 1: inventario de equipos y cuentas + actualizaciones automáticas.</li>
+  <li>Semana 2: gestor de contraseñas y 2FA en correo y banca.</li>
+  <li>Semana 3: WiFi seguro, red de invitados y revisión de dispositivos desconocidos.</li>
+  <li>Semana 4: backup 3-2-1, prueba de restauración y plan de incidente escrito en media página.</li>
+</ul>
+<p>¿Querés que lo revisemos juntos? Hacemos un diagnóstico de seguridad sin compromiso y te decimos por dónde empezar según tu negocio.</p>
+
+<h2 id="faq">Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Necesito un seguro de ciberseguridad?</summary><p>No es lo primero. Primero hacé identidades, actualizaciones y backups. El seguro cubre parte del daño, pero no evita el incidente ni recupera la información por vos.</p></details>
+<details><summary>¿El antivirus alcanza?</summary><p>Ayuda, pero no alcanza solo. La mayoría de los ingresos vienen de credenciales comprometidas o enlaces maliciosos, así que el doble factor y la revisión del correo pesan más.</p></details>
+<details><summary>¿Cuánto cuesta empezar?</summary><p>Un gestor de contraseñas y una app de autenticación pueden ser gratis. El gasto principal suele ser el tiempo de configuración y, si hace falta, una llave física de seguridad.</p></details>
+<details><summary>¿Qué hago si ya fui víctima de un phishing?</summary><p>Cambiá la contraseña desde otro equipo, revocá las sesiones activas, activá el doble factor y revisá los movimientos. Si ingresaron a tu correo, revisá también las reglas de reenvío automático.</p></details>
+<details><summary>¿Debo guardar las contraseñas en el navegador?</summary><p>Es aceptable si el perfil del navegador está protegido con contraseña del sistema. Un gestor dedicado da más control y permite compartir credenciales sin mostrarlas.</p></details>
+</div>
+      </article>
+
+      <div class="post-nav">
+        <a class="post-next" href="seguridad-de-redes-para-pymes.html"><span>Seguridad</span><b>Seguridad de redes para pymes: qué revisar y cómo protegerse</b><em>7 min de lectura</em></a>
+        <a class="post-next" href="contrasenas-seguras-para-pymes.html"><span>Ciberseguridad</span><b>Contraseñas seguras para pymes: la guía que no te va a aburrir</b><em>6 min de lectura</em></a>
+        <a class="post-next" href="camaras-ocultas-y-anti-espionaje.html"><span>Seguridad</span><b>Cámaras ocultas y equipos anti-espionaje: qué saber antes de comprar</b><em>6 min de lectura</em></a>
+      </div>
+
+      <div class="article-cta">
+        <h3>¿Lo resolvemos por vos?</h3>
+        <p>Contanos qué necesitás y te pasamos un diagnóstico y un presupuesto claro, sin compromiso. Servicio a distancia o en el lugar, en todo el país.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/5492325406322?text=Hola%20Mart%C3%ADn!%20Le%C3%AD%20la%20gu%C3%ADa%20de%20la%20web%20y%20quisiera%20consultarte%20por..." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+          <a class="btn btn-ghost" href="../index.html#herramientas">Ver las herramientas</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="../assets/logo.svg" alt="" width="34" height="34" />
+      <div>
+        <p class="footer-name">MF Tech <b>AR</b></p>
+        <p class="footer-tag">Tecnología que protege y hace crecer tu negocio.</p>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Enlaces del pie">
+      <a href="../index.html#servicios">Servicios</a>
+      <a href="../index.html#herramientas">Herramientas</a>
+      <a href="index.html">Guías</a>
+      <a href="../index.html#resenas">Reseñas</a>
+      <a href="../index.html#contacto">Contacto</a>
+    </nav>
+    <div class="footer-social" aria-label="Redes sociales">
+      <a href="https://facebook.com/mftechar" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.6l.4-3h-3V9.2c0-.9.3-1.5 1.6-1.5h1.5V5c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9V11H8v3h2.5v7h3Z" fill="currentColor"/></svg></a>
+      <a href="https://instagram.com/mftechar" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
+      <a href="https://wa.me/5492325406322" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.8 8.6c.3-.7.6-.7 1-.7h.5c.2 0 .4.1.5.5l.6 1.4c.1.3 0 .5-.2.7l-.5.6c-.1.2-.2.4 0 .7.4.7 1.1 1.5 2.1 2 .3.2.5.1.7 0l.6-.6c.2-.3.4-.3.7-.2l1.4.6c.4.2.5.3.5.5 0 .9-.5 2-1.6 2.3-.7.2-1.6.2-2.9-.4a9 9 0 0 1-3.8-3.6c-.6-1.1-.7-2-.5-2.7Z" fill="currentColor"/></svg></a>
+      <a href="https://x.com/mftechar" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4.2l4.1 5.6L17.3 4H20l-6.4 7.4L20.4 20h-4.2l-4.5-6.1L6.6 20H4l6.8-7.9L4 4Z" fill="currentColor"/></svg></a>
+      <a href="https://youtube.com/@mftechar" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.3 9.5v5l4.3-2.5-4.3-2.5Z" fill="currentColor"/></svg></a>
+      <a href="https://github.com/mftechar" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a8.6 8.6 0 0 0-2.7 16.8c.4.1.6-.2.6-.4v-1.6c-2.3.5-2.9-1-2.9-1-.4-1-1-1.3-1-1.3-.8-.5.1-.5.1-.5.9.1 1.3.9 1.3.9.8 1.3 2 .9 2.5.7.1-.6.3-.9.6-1.1-2-.2-4.1-1-4.1-4.4 0-1 .3-1.8.9-2.4-.1-.2-.4-1.2.1-2.4 0 0 .7-.2 2.5.9a8.5 8.5 0 0 1 4.4 0c1.7-1.1 2.5-.9 2.5-.9.5 1.2.2 2.2.1 2.4.5.6.9 1.4.9 2.4 0 3.4-2.1 4.2-4.1 4.4.3.3.6.9.6 1.8v2.6c0 .2.2.5.6.4A8.6 8.6 0 0 0 12 3Z" fill="currentColor"/></svg></a>
+      <a href="https://reddit.com/user/mftechar" target="_blank" rel="noopener" aria-label="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13.5" r="6.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.1 12.8 3.4l2.9.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16.4" cy="4.3" r="1.2" fill="currentColor"/><circle cx="9.5" cy="12.8" r="1" fill="currentColor"/><circle cx="14.5" cy="12.8" r="1" fill="currentColor"/><path d="M9.3 16.2c1.6 1.1 3.8 1.1 5.4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+      <a href="https://www.linkedin.com/in/martin-emmanuel-flores-99b99a65" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 3.5h15a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-15a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 10v6.5M7.5 7.5v.01M11 16.5V10m0 0c0-1.5 1-2.5 2.5-2.5S16 8.5 16 10v6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></a>
+      <a href="https://www.tiktok.com/@mftechar" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v10.5a2.5 2.5 0 1 1-2.5-2.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M14 3c.5 2.5 2.5 4.5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></a>
+    <a href="https://www.threads.net/@mftechar" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-2-1-3.5-2.5-4.5-1.5-1-3.5-1.5-5.5-1.5S8.5 8 7 9.5 5 12.5 5 15c0 3 2.5 5 5 5 2 0 3.5-1.5 4-4 0-2-1-3.5-2.5-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="https://t.me/mftechar" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5 3.8 10.2c-.8.3-.7 1.4.1 1.7l4.5 1.5 1.7 5.2c.3.8 1.3.9 1.8.2l2.3-3.1 4.8 3.2c.7.5 1.7.2 1.9-.8l2.3-16c.1-.8-.8-1.4-1.5-1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9.5 13.5 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+    </div>
+    <p class="footer-copy">© <span id="year">2026</span> MF Tech AR — Martín Flores — Hecho en Argentina</p>
+  </div>
+</footer>
+
+<script src="../assets/app.js" defer></script>
+<script>
+  // Barra de progreso de lectura
+  (function () {
+    var bar = document.querySelector('.reading-progress i');
+    if (!bar) return;
+    var tick = function () {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+      bar.style.width = Math.min(100, Math.max(0, p)) + '%';
+    };
+    addEventListener('scroll', tick, { passive: true });
+    addEventListener('resize', tick);
+    tick();
+  })();
+</script>
+</body>
+</html>

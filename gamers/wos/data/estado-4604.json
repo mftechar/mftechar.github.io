@@ -2,7 +2,7 @@
  "source": "WoS Atlas",
  "sourceUrl": "https://wosatlas.com",
  "serverId": "4604",
- "fetchedAt": "2026-12-17T22:36:50.274Z",
+ "fetchedAt": "2026-12-18T06:00:09.969Z",
  "boards": {
   "alliance.rank": {
    "board": "alliance.rank",
@@ -303,7 +303,7 @@
      "subject_server_id": null
     },
     {
-     "name": "Mustafa مصطف��",
+     "name": "Mustafa مصط��ى",
      "rank": 17,
      "value": 45,
      "subject_id": "207537716",
@@ -765,7 +765,7 @@
    "players": 2722,
    "alliances": 500,
    "player_power": 54267447667,
-   "refreshed_at": "2026-12-17T12:54:18.474498+00:00"
+   "refreshed_at": "2026-12-18T05:58:54.034899+00:00"
   },
   "season": null,
   "opened_at": "2026-08-04T05:57:31.797+00:00",
@@ -783,7 +783,7 @@
   "opened_at_precision": "month"
  },
  "summary": {
-  "as_of": "2026-12-17T12:54:18.474498+00:00",
+  "as_of": "2026-12-18T05:58:54.034899+00:00",
   "since": "2026-10-17",
   "series": [
    {
@@ -1143,18 +1143,18 @@
   ],
   "windows": {
    "7d": {
-    "from": "2026-12-10",
+    "from": "2026-12-11",
     "cities": {
      "now": 1459,
-     "pct": -2.99,
-     "then": 1504,
-     "delta": -45
+     "pct": -3.12,
+     "then": 1506,
+     "delta": -47
     },
     "players": {
      "now": 2722,
-     "pct": 0.44,
-     "then": 2710,
-     "delta": 12
+     "pct": 0.37,
+     "then": 2712,
+     "delta": 10
     },
     "alliances": {
      "now": 500,
@@ -1164,18 +1164,18 @@
     },
     "player_power": {
      "now": 54267447667,
-     "pct": 3.51,
-     "then": 52427634221,
-     "delta": 1839813446
+     "pct": 3.27,
+     "then": 52550948725,
+     "delta": 1716498942
     }
    },
    "30d": {
-    "from": "2026-11-17",
+    "from": "2026-11-18",
     "cities": {
      "now": 1459,
-     "pct": -14.13,
-     "then": 1699,
-     "delta": -240
+     "pct": -13.67,
+     "then": 1690,
+     "delta": -231
     },
     "players": {
      "now": 2722,
@@ -1191,9 +1191,9 @@
     },
     "player_power": {
      "now": 54267447667,
-     "pct": 25.44,
-     "then": 43263231317,
-     "delta": 11004216350
+     "pct": 24.11,
+     "then": 43726964342,
+     "delta": 10540483325
     }
    }
   },

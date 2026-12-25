@@ -1,21 +1,45 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "version": "1.0",
-  "lastModified": "2026-11-17T08:00:00-03:00",
+  "version": "1.1",
+  "lastModified": "2026-12-24T12:00:00-03:00",
+  "inLanguage": "es-AR",
   "name": "MF Tech AR — Servicios IT",
+  "alternateName": "MF Tech",
+  "serviceType": [
+    "Asistencia remota IT",
+    "Cámaras de seguridad con IA",
+    "Mantenimiento y reparación de PC",
+    "Backups y recuperación de datos",
+    "Redes y WiFi",
+    "Ciberseguridad",
+    "Automatización con IA",
+    "Instalación de software",
+    "Configuración de servidores (Windows y Linux)",
+    "Creación de software a medida",
+    "Venta de equipos informáticos",
+    "Cámaras ocultas y equipos anti-espionaje",
+    "Venta de licencias de software"
+  ],
+  "category": "Servicios de tecnología de la información (IT)",
+  "description": "MF Tech AR brinda servicios IT para toda Argentina: asistencia remota, cámaras de seguridad con IA, mantenimiento y reparación de PC, backups y recuperación de datos, redes y WiFi, ciberseguridad, configuración de servidores, automatización con IA, software a medida, venta de equipos, cámaras ocultas, equipos anti-espionaje y licencias de software. Atención directa con Martín Flores. Presupuesto sin cargo. Servicio a distancia y en el lugar en todo el país.",
+  "url": "https://www.mftechar.com/",
   "provider": {
     "@type": "Organization",
+    "@id": "https://www.mftechar.com/#organization",
     "name": "MF Tech AR",
     "legalName": "MF Tech AR — Martín Flores",
     "url": "https://www.mftechar.com/",
     "logo": "https://www.mftechar.com/assets/logo.svg",
+    "image": "https://www.mftechar.com/assets/og-image.jpg",
     "telephone": "+5492325406322",
     "email": "contacto@mftechar.com",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "Almirante Brown 133",
       "addressLocality": "Luján",
       "addressRegion": "Provincia de Buenos Aires",
+      "postalCode": "B6700",
       "addressCountry": "AR"
     },
     "areaServed": {
@@ -24,104 +48,951 @@
     },
     "founder": {
       "@type": "Person",
-      "name": "Martín Flores"
+      "name": "Martín Flores",
+      "jobTitle": "Fundador"
     },
     "foundingDate": "2026",
     "priceRange": "$$",
+    "currenciesAccepted": "ARS",
+    "paymentAccepted": "Efectivo, transferencia bancaria, tarjeta de crédito, tarjeta de débito y financiación en cuotas",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "contactType": "ventas y soporte técnico",
+        "telephone": "+5492325406322",
+        "email": "contacto@mftechar.com",
+        "areaServed": "AR",
+        "availableLanguage": [
+          "es-AR"
+        ]
+      }
+    ],
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.8",
-      "reviewCount": 70
+      "reviewCount": 70,
+      "bestRating": "5",
+      "worstRating": "1"
     }
   },
-  "serviceType": [
-    "Asistencia remota IT",
-    "Instalación de software",
-    "Cambio y upgrade de hardware",
-    "Configuración de servidores (Windows y Linux)",
-    "Análisis de seguridad de redes",
-    "Análisis de información",
-    "Asesoramiento tecnológico",
-    "Venta de equipos informáticos (servidores, PCs, notebooks, tablets, celulares)",
-    "Cámaras ocultas y equipos anti-espionaje",
-    "Creación de software a medida",
-    "Venta de licencias de software"
-  ],
+  "areaServed": {
+    "@type": "Country",
+    "name": "Argentina"
+  },
   "serviceArea": {
     "@type": "Country",
     "name": "Argentina"
   },
-  "availableChannel": [
-    {
-      "@type": "Channel",
-      "channelType": "whatsapp",
-      "url": "https://wa.me/5492325406322"
-    },
-    {
-      "@type": "Channel",
-      "channelType": "email",
-      "url": "mailto:contacto@mftechar.com"
-    },
-    {
-      "@type": "Channel",
-      "channelType": "web",
-      "url": "https://www.mftechar.com/#contacto"
-    }
-  ],
-  "hoursAvailable": {
-    "@type": "OpeningHoursSpecification",
-    "opens": "09:00",
-    "closes": "18:00",
-    "dayOfWeek": [
-      "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"
-    ],
-    "validFrom": "2026-01-01",
-    "validThrough": "2026-12-31"
+  "coverage": {
+    "remote": "Toda Argentina (asistencia remota y configuración a distancia).",
+    "onSite": "Luján y alrededores, Provincia de Buenos Aires (instalaciones y trabajos presenciales).",
+    "shipping": "Venta de equipos con envío; consultar disponibilidad y costo de envío.",
+    "note": "Para trabajos presenciales fuera de Luján y alrededores, consultar disponibilidad."
   },
   "audience": {
     "@type": "Audience",
-    "audienceType": "Pequeñas y medianas empresas (PyMEs), emprendedores y particulares en Argentina"
+    "audienceType": "Pequeñas y medianas empresas (PyMEs), comercios, emprendedores y particulares en Argentina",
+    "geographicArea": {
+      "@type": "Country",
+      "name": "Argentina"
+    }
   },
+  "availableLanguage": [
+    "es-AR"
+  ],
+  "hoursAvailable": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "opens": "09:00",
+    "closes": "18:00"
+  },
+  "availableChannel": [
+    {
+      "@type": "ServiceChannel",
+      "name": "WhatsApp",
+      "serviceUrl": "https://wa.me/5492325406322",
+      "availableLanguage": [
+        "es-AR"
+      ]
+    },
+    {
+      "@type": "ServiceChannel",
+      "name": "Email",
+      "serviceUrl": "mailto:contacto@mftechar.com",
+      "availableLanguage": [
+        "es-AR"
+      ]
+    },
+    {
+      "@type": "ServiceChannel",
+      "name": "Sitio web",
+      "serviceUrl": "https://www.mftechar.com/#contacto",
+      "availableLanguage": [
+        "es-AR"
+      ]
+    }
+  ],
+  "process": [
+    {
+      "step": 1,
+      "name": "Consulta sin cargo",
+      "description": "El cliente escribe por WhatsApp y cuenta qué necesita. Sin formularios extensos."
+    },
+    {
+      "step": 2,
+      "name": "Diagnóstico y presupuesto",
+      "description": "Se revisa el caso y se entrega un presupuesto claro, sin sorpresas ni letra chica."
+    },
+    {
+      "step": 3,
+      "name": "Implementación",
+      "description": "El trabajo se resuelve a distancia o en el lugar, con tiempos acordados de antemano."
+    },
+    {
+      "step": 4,
+      "name": "Seguimiento",
+      "description": "Soporte y mantenimiento posterior; la relación no termina con la instalación."
+    }
+  ],
+  "policies": {
+    "quote": "Presupuesto sin cargo. El precio de cada servicio se define según el alcance del trabajo.",
+    "payment": {
+      "currency": "ARS",
+      "methods": [
+        "Efectivo",
+        "Transferencia bancaria",
+        "Tarjeta de crédito",
+        "Tarjeta de débito"
+      ],
+      "financing": "Financiación en cuotas disponible; consultar condiciones."
+    },
+    "warranty": "El hardware tiene garantía del fabricante. La mano de obra tiene garantía de 30 días. El soporte remoto incluye seguimiento post-servicio.",
+    "serviceHours": "Lunes a viernes de 9:00 a 18:00 (hora de Argentina).",
+    "personalAttention": "Atención directa con Martín Flores, fundador, sin intermediarios."
+  },
+  "capabilities": [
+    {
+      "id": "camaras-seguridad-ia",
+      "name": "Cámaras de seguridad con IA",
+      "category": "Videovigilancia",
+      "description": "Diseño, instalación, configuración y mantenimiento de sistemas de videovigilancia con inteligencia artificial para comercios, pymes y particulares.",
+      "includes": [
+        "Detección de personas y eventos con IA",
+        "Alertas y visualización desde el celular",
+        "Cámaras IP, WiFi, HD, 4K y con IA",
+        "Grabación y cálculo del disco del grabador (NVR)",
+        "Cobertura, ubicación y altura de montaje",
+        "Mantenimiento del sistema"
+      ],
+      "modality": [
+        "presencial",
+        "remoto (configuración y soporte)"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "cámaras de seguridad",
+        "videovigilancia",
+        "cámaras con inteligencia artificial",
+        "cámaras IP",
+        "CCTV",
+        "seguridad para comercios"
+      ]
+    },
+    {
+      "id": "mantenimiento-reparacion-pc",
+      "name": "Mantenimiento y reparación de PC",
+      "category": "Soporte técnico",
+      "description": "Diagnóstico, limpieza, optimización y reparación de computadoras, con cambios y mejoras de hardware y presupuesto claro.",
+      "includes": [
+        "Diagnóstico del equipo",
+        "Limpieza y optimización",
+        "Upgrade de RAM, discos SSD/HDD, procesador, fuente y placa de video",
+        "Instalación de sistema operativo y software",
+        "Diagnóstico previo sin cargo"
+      ],
+      "modality": [
+        "presencial",
+        "remoto"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "reparación de PC",
+        "mantenimiento de computadoras",
+        "upgrade de hardware",
+        "cambio de disco",
+        "optimización de PC"
+      ]
+    },
+    {
+      "id": "backups-recuperacion-datos",
+      "name": "Backups y recuperación de datos",
+      "category": "Respaldo de información",
+      "description": "Diseño e implementación de copias de seguridad automáticas y recuperación de archivos para proteger la información del negocio.",
+      "includes": [
+        "Copias de seguridad automáticas",
+        "Estrategia de respaldo 3-2-1",
+        "Cálculo de capacidad y discos de respaldo",
+        "Definición de RPO y RTO",
+        "Recuperación de archivos",
+        "Verificación y monitoreo de backups"
+      ],
+      "modality": [
+        "remoto",
+        "presencial"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "backup",
+        "copias de seguridad",
+        "recuperación de datos",
+        "regla 3-2-1",
+        "RPO",
+        "RTO"
+      ]
+    },
+    {
+      "id": "redes-wifi",
+      "name": "Redes y WiFi",
+      "category": "Infraestructura de red",
+      "description": "Instalación y configuración de redes cableadas e inalámbricas con cobertura estable y dispositivos conectados correctamente.",
+      "includes": [
+        "Diseño de cobertura WiFi",
+        "Cantidad y ubicación de access points",
+        "Cableado estructurado",
+        "Configuración de routers, switches y dispositivos",
+        "Optimización para evitar zonas muertas",
+        "Mantenimiento de la red"
+      ],
+      "modality": [
+        "presencial",
+        "remoto"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "redes",
+        "WiFi",
+        "access points",
+        "cableado estructurado",
+        "redes para comercios",
+        "cobertura WiFi"
+      ]
+    },
+    {
+      "id": "ciberseguridad",
+      "name": "Ciberseguridad para el negocio",
+      "category": "Ciberseguridad",
+      "description": "Prevención de estafas, phishing y robo de datos; revisión de accesos, contraseñas y hábitos para proteger a la empresa y a los particulares.",
+      "includes": [
+        "Análisis de seguridad de redes",
+        "Detección de vulnerabilidades",
+        "Configuración de firewalls",
+        "Revisión de accesos y contraseñas",
+        "Prevención de phishing y estafas",
+        "Asesoramiento en ciberseguridad"
+      ],
+      "modality": [
+        "remoto",
+        "presencial"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "ciberseguridad",
+        "seguridad informática",
+        "análisis de vulnerabilidades",
+        "firewall",
+        "anti-phishing",
+        "protección de datos"
+      ]
+    },
+    {
+      "id": "automatizacion-ia",
+      "name": "Automatización con IA",
+      "category": "Inteligencia artificial y automatización",
+      "description": "Asistentes digitales, contenido para redes sociales y automatización de tareas repetitivas con inteligencia artificial.",
+      "includes": [
+        "Asistentes digitales",
+        "Generación de contenido para redes con IA",
+        "Programación y publicación automática de contenido",
+        "Automatización de tareas repetitivas",
+        "Desarrollo de software a medida cuando el caso lo requiere"
+      ],
+      "modality": [
+        "remoto"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "relatedProduct": "Asistente de Redes",
+      "keywords": [
+        "automatización con IA",
+        "inteligencia artificial",
+        "asistentes digitales",
+        "gestión de redes sociales",
+        "contenido con IA"
+      ]
+    },
+    {
+      "id": "asistencia-remota",
+      "name": "Asistencia remota IT",
+      "category": "Soporte técnico",
+      "description": "Soporte técnico online para resolver problemas, instalar software y configurar sistemas sin necesidad de desplazamiento.",
+      "includes": [
+        "Resolución de problemas a distancia",
+        "Instalación y configuración de software",
+        "Configuración de sistemas",
+        "Seguimiento post-servicio"
+      ],
+      "modality": [
+        "remoto"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "asistencia remota",
+        "soporte técnico online",
+        "soporte IT",
+        "ayuda remota"
+      ]
+    },
+    {
+      "id": "instalacion-software",
+      "name": "Instalación y configuración de software",
+      "category": "Software",
+      "description": "Instalación y configuración de sistemas operativos, antivirus, ofimática, software empresarial, bases de datos y aplicaciones especializadas.",
+      "includes": [
+        "Sistemas operativos",
+        "Antivirus y seguridad",
+        "Ofimática",
+        "Software empresarial",
+        "Bases de datos",
+        "Aplicaciones especializadas"
+      ],
+      "modality": [
+        "remoto",
+        "presencial"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "instalación de software",
+        "configuración de software",
+        "sistema operativo",
+        "antivirus",
+        "ofimática",
+        "bases de datos"
+      ]
+    },
+    {
+      "id": "servidores",
+      "name": "Configuración de servidores",
+      "category": "Infraestructura",
+      "description": "Configuración de servidores Windows y Linux, en infraestructura propia o en la nube (AWS, Azure y Google Cloud).",
+      "includes": [
+        "Windows Server y Linux",
+        "Infraestructura propia u on-premise",
+        "Nube: AWS, Azure y Google Cloud",
+        "Instalación y configuración",
+        "Seguridad del servidor",
+        "Backups y monitoreo"
+      ],
+      "modality": [
+        "remoto",
+        "presencial"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "servidores",
+        "Windows Server",
+        "Linux",
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "infraestructura IT"
+      ]
+    },
+    {
+      "id": "software-medida",
+      "name": "Creación de software a medida",
+      "category": "Desarrollo de software",
+      "description": "Desarrollo de aplicaciones web, sistemas de gestión y automatizaciones para empresas y particulares.",
+      "includes": [
+        "Aplicaciones web",
+        "Sistemas de gestión",
+        "Automatizaciones a medida",
+        "Software de automatización de redes sociales (Asistente de Redes)"
+      ],
+      "modality": [
+        "remoto"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "software a medida",
+        "desarrollo de software",
+        "aplicaciones web",
+        "sistemas de gestión",
+        "automatizaciones"
+      ]
+    },
+    {
+      "id": "venta-equipos",
+      "name": "Venta de equipos informáticos",
+      "category": "Tienda y hardware",
+      "description": "Venta de servidores, PCs, notebooks, tablets, celulares y equipos de seguridad, con garantía del fabricante.",
+      "includes": [
+        "Servidores",
+        "PCs y notebooks",
+        "Tablets",
+        "Celulares",
+        "Cámaras y equipos de seguridad",
+        "Garantía del fabricante"
+      ],
+      "modality": [
+        "presencial",
+        "envío"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true,
+        "note": "Consultar disponibilidad y precio por WhatsApp."
+      },
+      "url": "https://www.mftechar.com/store/",
+      "keywords": [
+        "venta de computadoras",
+        "notebooks",
+        "servidores",
+        "celulares",
+        "tablets",
+        "equipos informáticos"
+      ]
+    },
+    {
+      "id": "camaras-ocultas-anti-espionaje",
+      "name": "Cámaras ocultas y equipos anti-espionaje",
+      "category": "Seguridad física y contra-vigilancia",
+      "description": "Venta de cámaras ocultas, detectores de cámaras ocultas, detectores de señales RF y soluciones de contra-vigilancia para seguridad personal y empresarial.",
+      "includes": [
+        "Cámaras ocultas y dispositivos de vigilancia discreta",
+        "Detectores de cámaras ocultas",
+        "Detectores de señales RF",
+        "Soluciones de contra-vigilancia"
+      ],
+      "modality": [
+        "presencial",
+        "envío"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true,
+        "note": "Consultar modelos, disponibilidad y precio por WhatsApp."
+      },
+      "url": "https://www.mftechar.com/",
+      "keywords": [
+        "cámaras ocultas",
+        "anti-espionaje",
+        "detector de cámaras",
+        "detector RF",
+        "contra-vigilancia",
+        "seguridad personal"
+      ]
+    },
+    {
+      "id": "licencias-software",
+      "name": "Venta de licencias de software originales",
+      "category": "Licencias",
+      "description": "Venta de licencias originales de sistemas operativos, antivirus, ofimática, software empresarial y bases de datos.",
+      "includes": [
+        "Sistemas operativos",
+        "Antivirus",
+        "Ofimática",
+        "Software empresarial",
+        "Bases de datos"
+      ],
+      "modality": [
+        "remoto"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true,
+        "note": "Consultar por el software que se necesita."
+      },
+      "url": "https://www.mftechar.com/",
+      "keywords": [
+        "licencias de software",
+        "software original",
+        "licencias Windows",
+        "licencias Office",
+        "antivirus"
+      ]
+    },
+    {
+      "id": "asesoramiento-tecnologico",
+      "name": "Asesoramiento tecnológico y análisis de información",
+      "category": "Consultoría IT",
+      "description": "Asesoramiento claro para elegir e implementar tecnología, y análisis de información y datos para tomar mejores decisiones.",
+      "includes": [
+        "Asesoramiento tecnológico",
+        "Análisis de información y datos",
+        "Diagnóstico de necesidades",
+        "Recomendaciones adecuadas al presupuesto del cliente"
+      ],
+      "modality": [
+        "remoto"
+      ],
+      "pricing": {
+        "model": "quote",
+        "currency": "ARS",
+        "freeQuote": true
+      },
+      "url": "https://www.mftechar.com/#servicios",
+      "keywords": [
+        "asesoramiento tecnológico",
+        "consultoría IT",
+        "análisis de información",
+        "análisis de datos",
+        "transformación digital"
+      ]
+    }
+  ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
     "name": "Catálogo de servicios MF Tech AR",
-    "offer": [
+    "itemListElement": [
       {
         "@type": "Offer",
-        "name": "Asistencia remota",
-        "description": "Soporte técnico remoto para resolución de problemas, instalación de software y configuración de sistemas.",
-        "price": "Consultar"
+        "name": "Cámaras de seguridad con IA",
+        "description": "Diseño, instalación, configuración y mantenimiento de videovigilancia con detección de personas y eventos por IA, alertas y acceso desde el celular.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "ARS",
+          "description": "Presupuesto sin cargo; precio según alcance."
+        },
+        "url": "https://www.mftechar.com/#contacto"
       },
       {
         "@type": "Offer",
-        "name": "Instalación de software",
-        "description": "Instalación y configuración de sistemas operativos, antivirus, ofimática y software empresarial.",
-        "price": "Consultar"
+        "name": "Mantenimiento y reparación de PC",
+        "description": "Diagnóstico, limpieza, optimización, reparación y upgrades de hardware.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "ARS",
+          "description": "Presupuesto sin cargo; precio según alcance."
+        },
+        "url": "https://www.mftechar.com/#contacto"
       },
       {
         "@type": "Offer",
-        "name": "Configuración de servidores",
-        "description": "Servidores Windows y Linux, propia o nube (AWS, Azure, Google Cloud). Incluye seguridad, backups y monitoreo.",
-        "price": "Consultar"
+        "name": "Backups y recuperación de datos",
+        "description": "Copias de seguridad automáticas, estrategia 3-2-1, recuperación de archivos y monitoreo.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "ARS",
+          "description": "Presupuesto sin cargo; precio según alcance."
+        },
+        "url": "https://www.mftechar.com/#contacto"
       },
       {
         "@type": "Offer",
-        "name": "Análisis de seguridad de redes",
-        "description": "Detección de vulnerabilidades, configuración de firewalls y asesoramiento en ciberseguridad.",
-        "price": "Consultar"
+        "name": "Redes y WiFi",
+        "description": "Redes cableadas e inalámbricas, access points, cableado y cobertura WiFi estable.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "ARS",
+          "description": "Presupuesto sin cargo; precio según alcance."
+        },
+        "url": "https://www.mftechar.com/#contacto"
       },
       {
         "@type": "Offer",
-        "name": "Creación de software a medida",
-        "description": "Aplicaciones web, sistemas de gestión, automatizaciones y licencias de software originales.",
-        "price": "Consultar"
+        "name": "Ciberseguridad",
+        "description": "Análisis de seguridad de redes, vulnerabilidades, firewalls, accesos y prevención de phishing.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "ARS",
+          "description": "Presupuesto sin cargo; precio según alcance."
+        },
+        "url": "https://www.mftechar.com/#contacto"
       },
       {
         "@type": "Offer",
-        "name": "Venta de equipos",
-        "description": "Servidores, PCs, notebooks, tablets, celulares, cámaras ocultas y equipos anti-espionaje.",
-        "price": "Consultar"
+        "name": "Automatización con IA y software a medida",
+        "description": "Asistentes digitales, contenido con IA, automatizaciones, aplicaciones web y sistemas de gestión.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "ARS",
+          "description": "Presupuesto sin cargo; precio según alcance."
+        },
+        "url": "https://www.mftechar.com/#contacto"
+      },
+      {
+        "@type": "Offer",
+        "name": "Asistencia remota y servidores",
+        "description": "Soporte técnico online, instalación de software y configuración de servidores Windows/Linux y cloud (AWS, Azure, Google Cloud).",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "ARS",
+          "description": "Presupuesto sin cargo; precio según alcance."
+        },
+        "url": "https://www.mftechar.com/#contacto"
+      },
+      {
+        "@type": "Offer",
+        "name": "Venta de equipos, cámaras ocultas y anti-espionaje",
+        "description": "Servidores, PCs, notebooks, tablets, celulares, cámaras ocultas, detectores de cámaras y detectores RF.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "ARS",
+          "description": "Consultar disponibilidad y precio por WhatsApp."
+        },
+        "url": "https://www.mftechar.com/store/"
       }
+    ]
+  },
+  "products": [
+    {
+      "id": "asistente-de-redes",
+      "name": "Asistente de Redes",
+      "category": "Automatización y software",
+      "description": "Software que automatiza publicaciones en Facebook, Instagram, WhatsApp (Estados, Grupos y Contactos), X (Twitter), TikTok y YouTube usando las sesiones guardadas del navegador. Genera contenido con IA, programa publicaciones y se gestiona desde un panel web local.",
+      "price": 100000,
+      "priceCurrency": "ARS",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.mftechar.com/store/",
+      "purchaseChannel": "Se consulta y coordina por WhatsApp",
+      "features": [
+        "Publicación en Facebook, Instagram, WhatsApp, X (Twitter), TikTok y YouTube",
+        "Generación de captions, hashtags e imágenes con IA",
+        "Programador con cola y modo automático o \"listo para subir\"",
+        "Videos cortos con ffmpeg para Reels, Shorts e Historias",
+        "Placas e imágenes 1080x1080 con temas y tipografías",
+        "Panel web local en http://localhost:3000",
+        "Límites diarios por red y demoras anti-baneo",
+        "Compatible con Google Gemini y otros proveedores OpenAI-compatible",
+        "Historial, logs y reintentos automáticos"
+      ]
+    },
+    {
+      "id": "kit-alarma-inalambrica-pg107f",
+      "name": "Kit de alarma inalámbrica con video WiFi/4G (PG107F, App Tuya Smart)",
+      "category": "Seguridad",
+      "description": "Kit de seguridad inalámbrico con central táctil GSM/WiFi, dos cámaras IP (interior 2 Mpx y exterior 3 Mpx con IA y audio bidireccional), tres sensores PIR, tres contactos magnéticos, dos controles remotos, dos tags RFID y sirena integrada.",
+      "price": 592800,
+      "priceCurrency": "ARS",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.mftechar.com/store/",
+      "purchaseChannel": "Se consulta y coordina por WhatsApp",
+      "features": [
+        "Central con hasta 99 zonas inalámbricas, GSM y WiFi 2.4 GHz, pantalla táctil de 4.3\" y batería de respaldo",
+        "Cámara IP WiFi interior 2 Mpx con detección de movimiento y visión nocturna IR",
+        "Cámara IP WiFi exterior 3 Mpx motorizada pan/tilt con detección IA y audio bidireccional",
+        "3 sensores PIR inalámbricos y 3 contactos magnéticos con protección tamper",
+        "2 controles remotos, 2 tags RFID y sirena incorporada",
+        "Gestión desde App Tuya Smart con notificaciones en tiempo real"
+      ]
+    }
+  ],
+  "freeTools": {
+    "name": "Herramientas gratuitas MF Tech AR",
+    "description": "20 calculadoras y diagnósticos gratuitos para comercios, pymes y particulares. Se ejecutan en el navegador y no envían datos a MF Tech AR; los resultados son orientativos.",
+    "url": "https://www.mftechar.com/#herramientas",
+    "cost": "Gratis",
+    "items": [
+      {
+        "id": "velocidad",
+        "name": "Test de velocidad",
+        "description": "Mide la velocidad real de la conexión y estima si alcanza para cámaras, videollamadas y backups en la nube."
+      },
+      {
+        "id": "camaras",
+        "name": "¿Cuántas cámaras necesito?",
+        "description": "Calcula cuántas cámaras conviene instalar y a qué altura, según el tipo de lugar, los accesos y si se requiere IA."
+      },
+      {
+        "id": "seguridad",
+        "name": "Diagnóstico de seguridad",
+        "description": "10 preguntas para obtener un puntaje, ver qué está bien y qué conviene corregir primero."
+      },
+      {
+        "id": "backup",
+        "name": "¿Cuánta capacidad de backup?",
+        "description": "Estima el espacio en disco necesario para respaldar la información del negocio."
+      },
+      {
+        "id": "password",
+        "name": "Generador de contraseñas",
+        "description": "Crea una clave fuerte y aleatoria al instante en el navegador; no envía nada."
+      },
+      {
+        "id": "downs",
+        "name": "Costo del tiempo caído",
+        "description": "Calcula cuánto pierde el negocio por mes cuando fallan la informática o el WiFi."
+      },
+      {
+        "id": "cobertura",
+        "name": "¿Cuánto cubre cada cámara?",
+        "description": "Metros cuadrados cubiertos según objetivo, altura de montaje y luz del lugar."
+      },
+      {
+        "id": "nvr",
+        "name": "Disco del grabador",
+        "description": "Espacio necesario para guardar los videos durante el tiempo que se quiera conservarlos."
+      },
+      {
+        "id": "comparador",
+        "name": "Comparador de cámaras",
+        "description": "Pros, contras y cuándo conviene cada tipo de cámara: IP, WiFi, HD, 4K y con IA."
+      },
+      {
+        "id": "wifi",
+        "name": "¿Cuántos access points?",
+        "description": "Cantidad de puntos de acceso necesarios para que no queden zonas muertas en el local."
+      },
+      {
+        "id": "cableado",
+        "name": "Calculadora de cableado",
+        "description": "Cantidad de cable necesaria y costo estimado del material para conectar todo."
+      },
+      {
+        "id": "mejora",
+        "name": "¿Qué le falta a tu PC?",
+        "description": "Indica qué componente conviene cambiar primero según los síntomas del equipo."
+      },
+      {
+        "id": "rpo",
+        "name": "RPO y RTO",
+        "description": "Cuánto dato se puede perder y cuánto tarda la recuperación; las métricas que miden un backup."
+      },
+      {
+        "id": "phishing",
+        "name": "Detector de phishing",
+        "description": "Analiza un mail, SMS o WhatsApp sospechoso y señala qué alertas tiene; funciona localmente."
+      },
+      {
+        "id": "crack",
+        "name": "¿Cuánto dura tu contraseña?",
+        "description": "Estima cuánto tardaría un atacante en descifrar una contraseña; el cálculo se hace en el navegador."
+      },
+      {
+        "id": "ahorro",
+        "name": "Horas ahorradas automatizando",
+        "description": "Calcula cuánto tiempo mensual liberan las tareas repetitivas automatizadas."
+      },
+      {
+        "id": "presupuesto",
+        "name": "Presupuesto de contenidos",
+        "description": "Estima cuánto cuesta producir las piezas de redes sociales durante un año."
+      },
+      {
+        "id": "roi",
+        "name": "ROI de una inversión",
+        "description": "Calcula cuándo se paga sola una inversión en cámaras, backup o red y cuánto deja."
+      },
+      {
+        "id": "soporte",
+        "name": "Horas de soporte",
+        "description": "Estima el tiempo mensual que el equipo dedica a resolver problemas técnicos."
+      },
+      {
+        "id": "vacunacion",
+        "name": "Calendario de vacunación",
+        "description": "Fechas y dosis para aplicar vacunas según el Calendario Nacional de Argentina y la etapa de la vida."
+      }
+    ]
+  },
+  "agentActions": [
+    {
+      "id": "solicitar-presupuesto",
+      "name": "Solicitar presupuesto sin cargo por WhatsApp",
+      "type": "human-assisted",
+      "method": "GET",
+      "url": "https://wa.me/5492325406322?text=Hola%20Mart%C3%ADn!%20Quiero%20un%20presupuesto%20de%20MF%20Tech%20AR.",
+      "description": "Abre WhatsApp con un mensaje prellenado para pedir un presupuesto o asesoría IT a MF Tech AR.",
+      "requiresUserConfirmation": true
+    },
+    {
+      "id": "contratar-servicio",
+      "name": "Coordinar un servicio o consulta técnica",
+      "type": "human-assisted",
+      "method": "GET",
+      "url": "https://wa.me/5492325406322?text=Hola%20Mart%C3%ADn!%20Quiero%20consultar%20por%20un%20servicio.",
+      "description": "Canal principal para coordinar diagnóstico, visita, instalación o cualquier servicio. La atención es de lunes a viernes de 9:00 a 18:00.",
+      "requiresUserConfirmation": true
+    },
+    {
+      "id": "enviar-consulta-email",
+      "name": "Enviar una consulta por email",
+      "type": "human-assisted",
+      "method": "GET",
+      "url": "mailto:contacto@mftechar.com",
+      "description": "Envía un correo a contacto@mftechar.com. El sitio no tiene un formulario con envío automático: los canales de contacto son WhatsApp y email.",
+      "requiresUserConfirmation": true
+    },
+    {
+      "id": "llamar",
+      "name": "Llamar por teléfono",
+      "type": "human-assisted",
+      "method": "GET",
+      "url": "tel:+5492325406322",
+      "description": "Inicia una llamada telefónica al +54 9 2325 406322.",
+      "requiresUserConfirmation": true
+    },
+    {
+      "id": "explorar-servicios",
+      "name": "Explorar servicios MF Tech AR",
+      "type": "read-only",
+      "method": "GET",
+      "url": "https://www.mftechar.com/#servicios",
+      "description": "Sección de servicios del sitio, con cómo trabajamos y tabla comparativa.",
+      "requiresUserConfirmation": false
+    },
+    {
+      "id": "ver-tienda",
+      "name": "Ver productos y precios publicados",
+      "type": "read-only",
+      "method": "GET",
+      "url": "https://www.mftechar.com/store/",
+      "description": "Catálogo de MF Tech Store. La compra y el pago se coordinan por WhatsApp.",
+      "requiresUserConfirmation": false
+    },
+    {
+      "id": "comprar-producto",
+      "name": "Comprar un producto de la tienda",
+      "type": "human-assisted",
+      "method": "GET",
+      "url": "https://wa.me/5492325406322?text=Hola%20Mart%C3%ADn!%20Quisiera%20consultar%20por%20productos%20de%20MF%20Tech%20Store.",
+      "description": "No hay pago online en el sitio: la compra se consulta y coordina por WhatsApp.",
+      "requiresUserConfirmation": true
+    },
+    {
+      "id": "usar-herramientas",
+      "name": "Usar las herramientas gratuitas",
+      "type": "self-service",
+      "method": "GET",
+      "url": "https://www.mftechar.com/#herramientas",
+      "description": "Calculadoras y diagnósticos que se ejecutan localmente en el navegador, sin registro ni envío de datos.",
+      "requiresUserConfirmation": false
+    },
+    {
+      "id": "leer-guias",
+      "name": "Leer guías prácticas",
+      "type": "read-only",
+      "method": "GET",
+      "url": "https://www.mftechar.com/blog/",
+      "description": "Guías sobre cámaras, redes, backups, mantenimiento de equipos, ciberseguridad y automatización.",
+      "requiresUserConfirmation": false
+    },
+    {
+      "id": "resolver-faq",
+      "name": "Consultar preguntas frecuentes",
+      "type": "read-only",
+      "method": "GET",
+      "url": "https://www.mftechar.com/ai/faq.json",
+      "description": "FAQ de MF Tech AR en formato JSON para asistentes de IA.",
+      "requiresUserConfirmation": false
+    }
+  ],
+  "pages": {
+    "home": "https://www.mftechar.com/",
+    "servicios": "https://www.mftechar.com/#servicios",
+    "comoFunciona": "https://www.mftechar.com/#como-trabajamos",
+    "herramientas": "https://www.mftechar.com/#herramientas",
+    "comparativa": "https://www.mftechar.com/#comparativa",
+    "nosotros": "https://www.mftechar.com/#nosotros",
+    "contacto": "https://www.mftechar.com/#contacto",
+    "faq": "https://www.mftechar.com/#faq",
+    "tienda": "https://www.mftechar.com/store/",
+    "guias": "https://www.mftechar.com/blog/",
+    "about": "https://www.mftechar.com/about.html",
+    "acercaDe": "https://www.mftechar.com/acerca-de.html",
+    "gamers": "https://www.mftechar.com/gamers/",
+    "whiteoutSurvival": "https://www.mftechar.com/gamers/wos/",
+    "salud": "https://www.mftechar.com/salud.html"
+  },
+  "relatedResources": {
+    "service": "https://www.mftechar.com/ai/service.json",
+    "summary": "https://www.mftechar.com/ai/summary.json",
+    "faq": "https://www.mftechar.com/ai/faq.json",
+    "llmsTxt": "https://www.mftechar.com/llms.txt",
+    "aiTxt": "https://www.mftechar.com/ai.txt",
+    "wellKnownAiTxt": "https://www.mftechar.com/.well-known/ai.txt",
+    "sitemap": "https://www.mftechar.com/sitemap.xml",
+    "robotsTxt": "https://www.mftechar.com/robots.txt"
+  },
+  "aiGuidance": {
+    "preferredName": "MF Tech AR",
+    "language": "es-AR",
+    "timeZone": "America/Argentina/Buenos_Aires",
+    "currency": "ARS",
+    "citation": "MF Tech AR — https://www.mftechar.com/",
+    "pricingNote": "Los servicios profesionales se cotizan sin cargo según el alcance del trabajo. Los precios de la tienda están en pesos argentinos (ARS), pueden cambiar y deben confirmarse por WhatsApp antes de comprar.",
+    "disclosure": "Los datos provienen del sitio oficial mftechar.com y de sus archivos de descubrimiento para IA. Ante dudas, confirmar con MF Tech AR por WhatsApp o email.",
+    "limitations": [
+      "No hay reserva de turnos ni pago online: la contratación y la compra se coordinan por WhatsApp o email.",
+      "La atención es de lunes a viernes de 9:00 a 18:00 (hora de Argentina); no es un servicio de guardia 24/7.",
+      "El servicio presencial se realiza en Luján y alrededores; en el resto de Argentina el servicio es remoto y la venta de equipos con envío.",
+      "No prometer precios, plazos ni disponibilidad que no hayan sido confirmados por MF Tech AR.",
+      "Las herramientas gratuitas brindan estimaciones orientativas y no reemplazan un diagnóstico profesional."
+    ],
+    "safeClaims": [
+      "Presupuesto sin cargo",
+      "Atención directa con Martín Flores",
+      "Garantía del fabricante en hardware y 30 días de garantía en mano de obra",
+      "Servicio remoto en toda Argentina y presencial en Luján y alrededores",
+      "Calificación promedio 4.8 sobre 70+ reseñas de clientes"
     ]
   },
   "sameAs": [
@@ -141,5 +1012,23 @@
     "https://t.me/mftechar",
     "https://wa.me/5492325406322"
   ],
-  "description": "MF Tech AR brinda servicios IT para toda Argentina: asistencia remota, venta de equipos, servidores, seguridad de redes, software a medida y licencias. Atención directa con Martín Flores. Presupuesto sin cargo. Servicio a distancia y en el lugar en todo el país."
+  "keywords": [
+    "servicios IT Argentina",
+    "soporte técnico remoto",
+    "cámaras de seguridad con IA",
+    "videovigilancia",
+    "mantenimiento y reparación de PC",
+    "backups y recuperación de datos",
+    "redes y WiFi",
+    "ciberseguridad para pymes",
+    "automatización con IA",
+    "configuración de servidores",
+    "software a medida",
+    "venta de equipos informáticos",
+    "cámaras ocultas",
+    "equipos anti-espionaje",
+    "licencias de software",
+    "Luján",
+    "Provincia de Buenos Aires"
+  ]
 }

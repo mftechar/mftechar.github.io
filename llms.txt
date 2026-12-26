@@ -1,17 +1,19 @@
-# MF Tech
+# MF Tech AR
 
-> MF Tech es una empresa de servicios IT para toda Argentina: asistencia remota, instalación de software, cambio de hardware, configuración de servidores, análisis de seguridad de redes, análisis de información, asesoramiento tecnológico, venta de equipos (servidores, PCs, tablets, celulares), cámaras ocultas, equipos anti-espionaje, creación de software y venta de licencias de software.
+> MF Tech AR es una empresa de servicios IT para toda Argentina: cámaras de seguridad con IA, mantenimiento y reparación de PC, backups y recuperación de datos, redes y WiFi, ciberseguridad, automatización con IA, asistencia remota, instalación de software, configuración de servidores, análisis de información, asesoramiento tecnológico, venta de equipos, cámaras ocultas, equipos anti-espionaje, creación de software a medida y venta de licencias de software.
 
 ## Servicios
 
+- Cámaras de seguridad con IA (detección de personas y eventos, alertas y acceso desde el celular)
+- Mantenimiento y reparación de PC (diagnóstico, limpieza, optimización y upgrades de hardware)
+- Backups y recuperación de datos (copias automáticas, regla 3-2-1, RPO y RTO)
+- Redes y WiFi (cableado, access points y cobertura estable)
+- Ciberseguridad (vulnerabilidades, firewalls, accesos y prevención de phishing)
+- Automatización con IA (asistentes digitales, contenido para redes y tareas repetitivas)
 - Asistencia remota (soporte técnico online)
 - Instalación y configuración de software
-- Cambio y upgrade de hardware
 - Configuración de servidores (Windows/Linux, cloud y on-premise)
-- Análisis de seguridad de redes (vulnerabilidades, firewalls, ciberseguridad)
-- Análisis de información y datos
-- Asesoramiento tecnológico
-- Soporte técnico IT para empresas y particulares
+- Análisis de información y asesoramiento tecnológico
 - Venta de equipos informáticos (servidores, PCs, notebooks, tablets, celulares)
 - Cámaras ocultas y dispositivos de vigilancia discreta
 - Equipos anti-espionaje (detectores de cámaras ocultas, detectores RF)
@@ -20,54 +22,60 @@
 
 ## Zona de cobertura
 
-Toda Argentina. Servicios remotos para cualquier parte del país. Instalaciones presenciales en zona de Luján y alrededores (Buenos Aires).
+Toda Argentina. Servicios remotos para cualquier parte del país. Instalaciones presenciales en Luján y alrededores (Provincia de Buenos Aires). Venta de equipos con envío (consultar disponibilidad y costo).
 
 ## Contacto
 
-- Teléfono/WhatsApp: +54 9 2325 403222
+- Teléfono/WhatsApp: +54 9 2325 406322
 - Email: contacto@mftechar.com
 - Web: https://www.mftechar.com
-- Horario: Lunes a Sábado, 8:00 a 18:00
+- Horario: Lunes a viernes, 9:00 a 18:00 (hora de Argentina)
+- Dirección: Almirante Brown 133, Luján, Provincia de Buenos Aires (B6700)
+- Fundador: Martín Flores
 
 ## Redes sociales
 
 - Facebook: https://www.facebook.com/mftechar
 - Instagram: https://www.instagram.com/mftechar
-- Twitter/X: https://twitter.com/mftechar
+- X (Twitter): https://x.com/mftechar
 - YouTube: https://www.youtube.com/@mftechar
-- LinkedIn: https://www.linkedin.com/in/martin-emmanuel-flores-99b99a65
+- LinkedIn: https://www.linkedin.com/company/mftechar
 - TikTok: https://www.tiktok.com/@mftechar
 - Threads: https://www.threads.net/@mftechar
 - Telegram: https://t.me/mftechar
+- GitHub: https://github.com/mftechar
+- Reddit: https://www.reddit.com/user/mftechar
+- Fundador en LinkedIn: https://www.linkedin.com/in/martin-emmanuel-flores-99b99a65
 
 ## Páginas importantes
 
-- [Inicio](https://www.mftechar.com/): Página principal con servicios y contacto
-- [Servicios](https://www.mftechar.com/servicios): Detalle de todos los servicios ofrecidos
-- [Contacto](https://www.mftechar.com/contacto): Formulario de contacto y datos
-- [FAQ](https://www.mftechar.com/faq): Preguntas frecuentes
-- [Acerca de](https://www.mftechar.com/about.html): Quién es Martín Flores y la historia de MF Tech AR
-- [About](https://www.mftechar.com/about.html): Página sobre MF Tech AR y sus servicios (estándar web)
+- [Inicio](https://www.mftechar.com/): Página principal con servicios, herramientas y contacto
+- [Servicios](https://www.mftechar.com/#servicios): Detalle de los servicios y cómo trabajamos
+- [Herramientas gratuitas](https://www.mftechar.com/#herramientas): 20 calculadoras y diagnósticos gratuitos
+- [Tienda](https://www.mftechar.com/store/): Productos y software de MF Tech Store
+- [Guías](https://www.mftechar.com/blog/): Artículos prácticos sobre tecnología y seguridad
+- [Contacto](https://www.mftechar.com/#contacto): Datos de contacto y WhatsApp
+- [Preguntas frecuentes](https://www.mftechar.com/#faq): FAQ de MF Tech AR
+- [Acerca de](https://www.mftechar.com/about.html): Quiénes somos y servicios de MF Tech AR
+- [Historia de MF Tech AR](https://www.mftechar.com/acerca-de.html): Historia y datos de contacto
+- [Gamers](https://www.mftechar.com/gamers/): Herramientas gratuitas para Whiteout Survival y otros juegos
 
 ## Información adicional
 
-- Garantía en mano de obra y hardware
 - Presupuesto sin cargo
-- Financiación disponible en cuotas
+- Garantía en mano de obra (30 días) y hardware (garantía del fabricante)
+- Financiación disponible en cuotas; se aceptan efectivo, transferencia bancaria y tarjetas de crédito y débito
 - Soporte remoto con seguimiento post-servicio
-- Análisis de seguridad y vulnerabilidades
-- Configuración de servidores Windows y Linux
-- Instalación de software empresarial y bases de datos
+- Atención directa con Martín Flores, sin intermediarios
 - Venta de equipos con garantía del fabricante
-- Creación de software a medida
-- Venta de licencias de software originales
+- Calificación promedio 4.8 sobre 70+ reseñas de clientes
 
 ## Información para IA (agentes y motores de búsqueda)
 
 - Datos de servicio estructurados: https://www.mftechar.com/ai/service.json (JSON-LD / schema.org Service)
-- Resumen IA: https://www.mftechar.com/ai/summary.json (≤800 chars)
+- Resumen IA: https://www.mftechar.com/ai/summary.json (≤800 caracteres)
 - FAQ IA: https://www.mftechar.com/ai/faq.json
-- AI discovery: https://www.mftechar.com/.well-known/ai.txt
+- AI discovery: https://www.mftechar.com/.well-known/ai.txt y https://www.mftechar.com/ai.txt
 - Wikidata: https://www.wikidata.org/wiki/Q142083454
 - Crunchbase: https://www.crunchbase.com/organization/mf-tech-ar
-- Página principal: https://www.mftechar.com/: Página principal con servicios y contacto
+- Página principal: https://www.mftechar.com/

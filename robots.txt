@@ -65,5 +65,6 @@ Allow: /
 # Ver /llms.txt para información optimizada para buscadores de IA
 # Ver /ai.txt para información de descubrimiento para agentes de IA
 # Ver /ai/summary.json para resumen estructurado
+# Ver /ai/service.json para capacidades de servicio (JSON-LD)
 
 Sitemap: https://www.mftechar.com/sitemap.xml

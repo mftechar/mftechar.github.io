@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "@type": "Service",
   "version": "1.1",
-  "lastModified": "2026-12-24T12:00:00-03:00",
+  "lastModified": "2026-12-25T12:00:00-03:00",
   "inLanguage": "es-AR",
   "name": "MF Tech AR — Servicios IT",
   "alternateName": "MF Tech",
@@ -22,7 +22,7 @@
     "Venta de licencias de software"
   ],
   "category": "Servicios de tecnología de la información (IT)",
-  "description": "MF Tech AR brinda servicios IT para toda Argentina: asistencia remota, cámaras de seguridad con IA, mantenimiento y reparación de PC, backups y recuperación de datos, redes y WiFi, ciberseguridad, configuración de servidores, automatización con IA, software a medida, venta de equipos, cámaras ocultas, equipos anti-espionaje y licencias de software. Atención directa con Martín Flores. Presupuesto sin cargo. Servicio a distancia y en el lugar en todo el país.",
+  "description": "MF Tech AR brinda servicios IT para toda Argentina: asistencia remota, cámaras de seguridad con IA, mantenimiento y reparación de PC, backups y recuperación de datos, redes y WiFi, ciberseguridad, configuración de servidores, automatización con IA, software a medida, venta de equipos, cámaras ocultas, equipos anti-espionaje y licencias de software. Atención directa con Martín Flores. Presupuesto sin cargo. Servicio remoto en todo el país y presencial en Luján y alrededores.",
   "url": "https://www.mftechar.com/",
   "provider": {
     "@type": "Organization",

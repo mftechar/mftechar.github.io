@@ -1,10 +1,10 @@
 {
-  "version": "1.0",
-  "lastModified": "2026-11-17T08:00:00-03:00",
+  "version": "1.1",
+  "lastModified": "2026-12-25T12:00:00-03:00",
   "faqs": [
     {
       "question": "¿Qué servicios ofrece MF Tech?",
-      "answer": "MF Tech ofrece servicios IT para toda Argentina: asistencia remota, instalación de software, cambio de hardware, configuración de servidores, análisis de seguridad de redes, análisis de información, asesoramiento tecnológico, venta de equipos (servidores, PCs, tablets, celulares), cámaras ocultas, equipos anti-espionaje, creación de software a medida y venta de licencias de software."
+      "answer": "MF Tech ofrece servicios IT para toda Argentina: cámaras de seguridad con IA, mantenimiento y reparación de PC, backups y recuperación de datos, redes y WiFi, ciberseguridad, automatización con IA, asistencia remota, instalación de software, configuración de servidores, análisis de seguridad de redes, análisis de información, asesoramiento tecnológico, venta de equipos (servidores, PCs, notebooks, tablets, celulares), cámaras ocultas, equipos anti-espionaje, creación de software a medida y venta de licencias de software."
     },
     {
       "question": "¿Venden equipos informáticos?",
@@ -40,7 +40,11 @@
     },
     {
       "question": "¿Cómo contactar a MF Tech?",
-      "answer": "Podés contactarnos por WhatsApp al +54 9 2325 406322, por email a contacto@mftechar.com o a través de nuestro formulario de contacto."
+      "answer": "Podés contactarnos por WhatsApp al +54 9 2325 406322 o por email a contacto@mftechar.com."
+    },
+    {
+      "question": "¿Cuál es el horario de atención?",
+      "answer": "Atendemos de lunes a viernes, de 9:00 a 18:00 (hora de Argentina)."
     },
     {
       "question": "¿Ofrecen garantía?",

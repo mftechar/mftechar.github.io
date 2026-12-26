@@ -1,25 +1,30 @@
 {
-  "version": "1.0",
-  "lastModified": "2026-11-17T08:00:00-03:00",
+  "version": "1.1",
+  "lastModified": "2026-12-25T12:00:00-03:00",
   "name": "MF Tech AR",
   "url": "https://www.mftechar.com/",
-  "description": "MF Tech AR brinda servicios IT para toda Argentina: asistencia remota, venta de equipos, servidores, seguridad de redes, software a medida y licencias. Atención directa con Martín Flores. Presupuesto sin cargo. Servicio a distancia y en el lugar en todo el país.",
+  "description": "MF Tech AR brinda servicios IT para toda Argentina: cámaras de seguridad con IA, mantenimiento y reparación de PC, backups, redes y WiFi, ciberseguridad, automatización con IA, asistencia remota, servidores, software a medida, venta de equipos y licencias. Atención directa con Martín Flores. Presupuesto sin cargo. Servicio remoto en todo el país y presencial en Luján y alrededores.",
   "serviceType": [
     "Asistencia remota IT",
-    "Instalación de software",
-    "Cambio y upgrade de hardware",
+    "Cámaras de seguridad con IA",
+    "Mantenimiento y reparación de PC",
+    "Backups y recuperación de datos",
+    "Redes y WiFi",
+    "Ciberseguridad",
+    "Automatización con IA",
     "Configuración de servidores",
-    "Análisis de seguridad de redes",
-    "Asesoramiento tecnológico",
+    "Creación de software a medida",
     "Venta de equipos informáticos",
-    "Software a medida",
-    "Licencias de software"
+    "Cámaras ocultas y equipos anti-espionaje",
+    "Venta de licencias de software"
   ],
   "areaServed": "Argentina",
   "telephone": "+5492325406322",
   "email": "contacto@mftechar.com",
-  "address": "Luján, Provincia de Buenos Aires, Argentina",
-  "hours": "Lunes a Viernes 09:00-18:00",
+  "address": "Almirante Brown 133, Luján, Provincia de Buenos Aires, Argentina",
+  "hours": "Lunes a viernes, 9:00 a 18:00 (hora de Argentina)",
   "founder": "Martín Flores",
-  "contact": "https://wa.me/5492325406322"
+  "contact": "https://wa.me/5492325406322",
+  "serviceManifest": "https://www.mftechar.com/ai/service.json",
+  "faq": "https://www.mftechar.com/ai/faq.json"
 }

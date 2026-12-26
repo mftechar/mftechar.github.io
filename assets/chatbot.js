@@ -53,7 +53,7 @@
     },
     {
       test: /servicios|qu[eé] hac[eé]is|qué hacés|opciones/i,
-      respuesta: 'Ofrecemos: asistencia remota, instalación de software, cambio de hardware, configuración de servidores, análisis de seguridad de redes, análisis de información, asesoramiento tecnológico, venta de equipos, cámaras ocultas, equipos anti-espionaje, creación de software y venta de licencias. ¿Sobre cuál querés saber más?',
+      respuesta: 'Ofrecemos: cámaras de seguridad con IA, mantenimiento y reparación de PC, backups y recuperación de datos, redes y WiFi, ciberseguridad, automatización con IA, asistencia remota, configuración de servidores, software a medida, venta de equipos, cámaras ocultas y equipos anti-espionaje, y venta de licencias de software. ¿Sobre cuál querés saber más?',
       quick: ['Ver servicios', 'Consultar por WhatsApp']
     },
     {
@@ -63,12 +63,12 @@
     },
     {
       test: /horario|atienden|atienden?|atenci[oó]n/i,
-      respuesta: 'Atendemos de lunes a sábado, de 08:00 a 18:00. También respondemos por WhatsApp fuera de horario.',
+      respuesta: 'Atendemos de lunes a viernes, de 9:00 a 18:00 (hora de Argentina). Escribinos por WhatsApp y te respondemos en horario de atención.',
       quick: ['Escribir por WhatsApp']
     },
     {
       test: /donde|ubicaci[oó]n|donde est[aá]n|lujan|zona/i,
-      respuesta: 'Tenemos base en Luján (Buenos Aires) y atendemos toda Argentina. Los servicios remotos llegan a cualquier lugar del país.',
+      respuesta: 'Tenemos base en Luján (Buenos Aires). El servicio presencial es en Luján y alrededores; la asistencia remota llega a cualquier lugar de Argentina.',
       quick: ['Ver contacto']
     },
     {

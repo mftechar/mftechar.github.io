@@ -3,6 +3,10 @@
   "note": "Actualizado por GitHub Actions. No editar a mano.",
   "codes": [
     {
+      "code": "GOGOWOS",
+      "publishedAt": "Wed, 30 Dec 2026 22:55:01 +0000"
+    },
+    {
       "code": "JESSIE1230",
       "publishedAt": "Wed, 30 Dec 2026 07:40:02 +0000"
     },
@@ -16,7 +20,7 @@
     },
     {
       "code": "HAPPYXMAS26",
-      "publishedAt": "Fri, 25 Dec 2026 08:10:02 +0000"
+      "publishedAt": ""
     },
     {
       "code": "WINTER26",
@@ -48,10 +52,6 @@
     },
     {
       "code": "GUDOKYTKOR",
-      "publishedAt": ""
-    },
-    {
-      "code": "THANKYOU26",
       "publishedAt": ""
     }
   ]

@@ -12,7 +12,7 @@
     },
     {
       "code": "JESSIE1230",
-      "publishedAt": "Wed, 30 Dec 2026 07:40:02 +0000"
+      "publishedAt": ""
     },
     {
       "code": "WOS2027",
@@ -44,10 +44,6 @@
     },
     {
       "code": "NINJADAY",
-      "publishedAt": ""
-    },
-    {
-      "code": "HELLODECEMBER",
       "publishedAt": ""
     }
   ]

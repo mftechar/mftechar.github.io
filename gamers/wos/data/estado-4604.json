@@ -2,7 +2,7 @@
  "source": "WoS Atlas",
  "sourceUrl": "https://wosatlas.com",
  "serverId": "4604",
- "fetchedAt": "2027-01-01T20:36:38.625Z",
+ "fetchedAt": "2027-01-02T07:21:05.857Z",
  "boards": {
   "alliance.rank": {
    "board": "alliance.rank",
@@ -774,7 +774,7 @@
    "players": 2745,
    "alliances": 499,
    "player_power": 58980479564,
-   "refreshed_at": "2027-01-01T10:40:00.259073+00:00"
+   "refreshed_at": "2027-01-02T07:19:15.294516+00:00"
   },
   "season": null,
   "opened_at": "2026-08-04T05:57:31.797+00:00",
@@ -792,7 +792,7 @@
   "opened_at_precision": "month"
  },
  "summary": {
-  "as_of": "2027-01-01T10:40:00.259073+00:00",
+  "as_of": "2027-01-02T07:19:15.294516+00:00",
   "since": "2026-10-17",
   "series": [
    {
@@ -1242,18 +1242,18 @@
   ],
   "windows": {
    "7d": {
-    "from": "2026-12-25",
+    "from": "2026-12-26",
     "cities": {
      "now": 1316,
-     "pct": -3.16,
-     "then": 1359,
-     "delta": -43
+     "pct": -2.59,
+     "then": 1351,
+     "delta": -35
     },
     "players": {
      "now": 2745,
-     "pct": 0.55,
-     "then": 2730,
-     "delta": 15
+     "pct": 0.51,
+     "then": 2731,
+     "delta": 14
     },
     "alliances": {
      "now": 499,
@@ -1263,24 +1263,24 @@
     },
     "player_power": {
      "now": 58980479564,
-     "pct": 4.7,
-     "then": 56333276641,
-     "delta": 2647202923
+     "pct": 4.24,
+     "then": 56583012795,
+     "delta": 2397466769
     }
    },
    "30d": {
-    "from": "2026-12-02",
+    "from": "2026-12-03",
     "cities": {
      "now": 1316,
-     "pct": -15.42,
-     "then": 1556,
-     "delta": -240
+     "pct": -15.21,
+     "then": 1552,
+     "delta": -236
     },
     "players": {
      "now": 2745,
-     "pct": 1.89,
-     "then": 2694,
-     "delta": 51
+     "pct": 1.78,
+     "then": 2697,
+     "delta": 48
     },
     "alliances": {
      "now": 499,
@@ -1290,9 +1290,9 @@
     },
     "player_power": {
      "now": 58980479564,
-     "pct": 20.11,
-     "then": 49104458521,
-     "delta": 9876021043
+     "pct": 19.24,
+     "then": 49464908849,
+     "delta": 9515570715
     }
    }
   },
